@@ -1,0 +1,30 @@
+{
+  "name": "future-everest",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "tsc --noEmit && vite build --base=./",
+    "assets": "node scripts/models.mjs && node scripts/world.mjs",
+    "test": "tsx --test tests/*.test.ts",
+    "playtest": "node tests/browser.mjs",
+    "route": "node tests/browser-route.mjs",
+    "views": "node tests/views.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.19.3",
+    "@fontsource/exo-2": "^5.3.1",
+    "@fontsource/racing-sans-one": "^5.3.1",
+    "three": "^0.179.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.179.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "vite": "^7.3.8"
+  }
+}

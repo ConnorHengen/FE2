@@ -1,0 +1,350 @@
+{
+  "axe": [
+    "Ice Axe",
+    95,
+    "Climb blue ice, chip brittle walls or strike an attacker.",
+    "IceAxe"
+  ],
+  "o2": [
+    "Oxygen Canister",
+    32,
+    "Full stamina and oxygen for 45 seconds.",
+    "OxygenCanister"
+  ],
+  "flare": [
+    "Flare",
+    16,
+    "Light, warmth and a rescue signal for 35 seconds.",
+    "Flare"
+  ],
+  "rope": [
+    "Climbing Rope",
+    60,
+    "Traverse marked ropes with a carabiner.",
+    "ClimbingRope"
+  ],
+  "clip": [
+    "Carabiner",
+    28,
+    "Locks your harness to a climbing rope.",
+    "Carabiner"
+  ],
+  "bar": [
+    "Energy Bar",
+    10,
+    "Restore 60 stamina and 40 nutrition.",
+    "EnergyBar"
+  ],
+  "coffee": [
+    "Hot Coffee",
+    14,
+    "Restore 45 stamina, 25 heat and 15 hydration.",
+    "Coffee"
+  ],
+  "water": [
+    "Water Bottle",
+    10,
+    "Restore 60 hydration.",
+    "WaterBottle"
+  ],
+  "med": [
+    "First Aid Kit",
+    36,
+    "Treat injury and recover 60 health.",
+    "FirstAidKit"
+  ],
+  "radio": [
+    "Radio",
+    52,
+    "Tune to the rescue channel for directions.",
+    "Radio"
+  ],
+  "nitro": [
+    "Nitroglycerin",
+    0,
+    "Deliver to the marked obstruction. Avoid jumps and hard landings.",
+    "NitroglycerinCanister"
+  ],
+  "laser": [
+    "Ice Melting Laser",
+    125,
+    "Clear thick ice at a marked fault.",
+    "Laser"
+  ],
+  "torch": [
+    "Flashlight",
+    30,
+    "Toggle a battery-powered lamp.",
+    "Flashlight"
+  ],
+  "cell": [
+    "Batteries",
+    8,
+    "Restore lamp charge.",
+    "Batteries"
+  ],
+  "heat": [
+    "Hand Warmers",
+    22,
+    "Restore 25 heat and slow cooling for 60 seconds.",
+    "HandWarmers"
+  ],
+  "cash": [
+    "Future Money",
+    1,
+    "Accepted at all Summit Plaza and resort shops.",
+    "Money"
+  ],
+  "goggles": [
+    "Snow Goggles",
+    52,
+    "Reduce snow glare by 80%.",
+    "Goggles_01",
+    "Eyewear",
+    {
+      "glare": 0.8
+    },
+    "#40cddd"
+  ],
+  "shades": [
+    "Sport Shades",
+    24,
+    "Reduce snow glare by 40%.",
+    "Shades",
+    "Eyewear",
+    {
+      "glare": 0.4
+    },
+    "#433883"
+  ],
+  "down": [
+    "Expedition Down",
+    115,
+    "Cut heat loss by 60%.",
+    "Jacket_Insulated_01",
+    "Jacket",
+    {
+      "heat": 0.6
+    },
+    "#ffac19"
+  ],
+  "shell": [
+    "Storm Shell",
+    95,
+    "Block 85% of wind chill.",
+    "Jacket_Shell",
+    "Jacket",
+    {
+      "wind": 0.85,
+      "heat": 0.25
+    },
+    "#169fa4"
+  ],
+  "boots": [
+    "Alpine Boots",
+    55,
+    "Grip slick ice.",
+    "Boots",
+    "Boots",
+    {
+      "grip": 0.85
+    },
+    "#be6632"
+  ],
+  "spikes": [
+    "Crampons",
+    66,
+    "Access steep glacial walls.",
+    "Crampons",
+    "Accessories",
+    {
+      "grip": 1
+    },
+    "#f6a813"
+  ],
+  "pack": [
+    "Hauler 42",
+    62,
+    "Carry 18 extra units.",
+    "Hauler",
+    "Backpack",
+    {
+      "capacity": 18
+    },
+    "#dd3846"
+  ],
+  "hat": [
+    "Headlamp",
+    42,
+    "Continuous hands-free light.",
+    "Lamp",
+    "Headwear",
+    {
+      "lamp": 1
+    },
+    "#ffcc22"
+  ],
+  "mask": [
+    "Fleece Mask",
+    27,
+    "Block 35% of wind chill.",
+    "Mask",
+    "Face",
+    {
+      "wind": 0.35
+    },
+    "#313645"
+  ],
+  "shirt": [
+    "Thermal Vest",
+    45,
+    "Reduce heat loss by 20%.",
+    "Vest",
+    "Base layer",
+    {
+      "heat": 0.2
+    },
+    "#30b6da"
+  ],
+  "pants": [
+    "Snow Trousers",
+    60,
+    "Reduce heat loss by 25%.",
+    "Pants",
+    "Trousers",
+    {
+      "heat": 0.25
+    },
+    "#393d8e"
+  ],
+  "gloves": [
+    "Insulated Gloves",
+    39,
+    "Halve exertion while climbing.",
+    "Gloves",
+    "Gloves",
+    {
+      "climb": 0.5,
+      "heat": 0.1
+    },
+    "#8f3ac3"
+  ],
+  "parka": [
+    "Polar Parka",
+    195,
+    "72% less heat loss, 40% less wind chill. Heavy lining slows sprints.",
+    "Parka",
+    "Jacket",
+    {
+      "heat": 0.72,
+      "wind": 0.4,
+      "speed": -0.08
+    },
+    "#126b94"
+  ],
+  "anorak": [
+    "Flash Anorak",
+    85,
+    "Move 12% faster. Reduces cooling by 18%.",
+    "Anorak",
+    "Jacket",
+    {
+      "heat": 0.18,
+      "speed": 0.12
+    },
+    "#f34268"
+  ],
+  "fleece": [
+    "Echo Fleece",
+    78,
+    "Stretch weave cuts climbing effort by 25% and cooling by 17%.",
+    "Fleece",
+    "Base layer",
+    {
+      "heat": 0.17,
+      "climb": 0.25
+    },
+    "#f77724"
+  ],
+  "mitts": [
+    "Summit Mitts",
+    65,
+    "Reduce heat loss by 24% and climbing effort by 12%.",
+    "Mitts",
+    "Gloves",
+    {
+      "heat": 0.24,
+      "climb": 0.12
+    },
+    "#eb5440"
+  ],
+  "thermal": [
+    "Thermal Bibs",
+    92,
+    "Reduce heat loss by 34%.",
+    "Bibs",
+    "Trousers",
+    {
+      "heat": 0.34
+    },
+    "#4882b4"
+  ],
+  "hikers": [
+    "Ridge Runners",
+    88,
+    "Move 14% faster with moderate ice traction.",
+    "Runners",
+    "Boots",
+    {
+      "speed": 0.14,
+      "grip": 0.44
+    },
+    "#f8b500"
+  ],
+  "visor": [
+    "Sunset Visor",
+    82,
+    "Blocks 95% of snow glare.",
+    "Visor",
+    "Eyewear",
+    {
+      "glare": 0.95
+    },
+    "#fa7638"
+  ],
+  "beanie": [
+    "Aurora Beanie",
+    38,
+    "Wool hat reduces cooling by 18%.",
+    "Beanie",
+    "Headwear",
+    {
+      "heat": 0.18
+    },
+    "#832378"
+  ],
+  "scarf": [
+    "Trail Scarf",
+    45,
+    "Cuts wind chill by 48% and heat loss by 12%.",
+    "Scarf",
+    "Face",
+    {
+      "wind": 0.48,
+      "heat": 0.12
+    },
+    "#ec4028"
+  ],
+  "haul": [
+    "Rescue 65",
+    130,
+    "Carry 36 extra units with a small speed penalty.",
+    "RescuePack",
+    "Backpack",
+    {
+      "capacity": 36,
+      "speed": -0.07
+    },
+    "#f7b722"
+  ]
+}

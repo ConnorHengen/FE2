@@ -1,0 +1,5755 @@
+[
+  {
+    "name": "Summit Plaza",
+    "alt": 8848,
+    "weather": "Clear",
+    "model": "LVL_01_SummitPlaza",
+    "areas": [
+      {
+        "type": "lift",
+        "x": 0,
+        "a": -3,
+        "b": 3,
+        "w": 5,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "mall",
+        "x": 0,
+        "a": 3,
+        "b": 29,
+        "w": 20,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "snow",
+        "x": 0,
+        "a": 29,
+        "b": 37,
+        "w": 9,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "cave",
+        "x": 0,
+        "a": 37,
+        "b": 53,
+        "w": 9,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "cave",
+        "x": 0,
+        "a": 53,
+        "b": 63,
+        "w": 8,
+        "y": 1.45,
+        "end": 1.45
+      },
+      {
+        "type": "beam",
+        "x": 0,
+        "a": 63,
+        "b": 70,
+        "w": 1.5,
+        "y": 1.45,
+        "end": 1.45
+      },
+      {
+        "type": "cave",
+        "x": 0,
+        "a": 70,
+        "b": 79,
+        "w": 9,
+        "y": 1.45,
+        "end": 1.45
+      },
+      {
+        "type": "cave",
+        "x": 0,
+        "a": 79,
+        "b": 93,
+        "w": 10,
+        "y": 5,
+        "end": 5
+      },
+      {
+        "type": "steel",
+        "x": -9.5,
+        "a": 29,
+        "b": 36,
+        "w": 10,
+        "y": 0,
+        "end": 0,
+        "extension": true
+      },
+      {
+        "type": "hut",
+        "x": -21.5,
+        "a": 21,
+        "b": 45,
+        "w": 14,
+        "y": 0,
+        "end": 0,
+        "extension": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "lift",
+        "x": 0,
+        "s": 2.9,
+        "y": 0,
+        "kind": "door",
+        "name": "Summit Express"
+      },
+      {
+        "id": "shop0",
+        "x": -6,
+        "s": 10,
+        "y": 0,
+        "kind": "shop",
+        "name": "McAltitude",
+        "stock": [
+          "bar",
+          "water",
+          "coffee"
+        ],
+        "role": "Employee",
+        "lines": [
+          "Welcome to McAltitude. Buying or selling?"
+        ]
+      },
+      {
+        "id": "shop1",
+        "x": 6,
+        "s": 10,
+        "y": 0,
+        "kind": "shop",
+        "name": "Starbrrrs",
+        "stock": [
+          "coffee",
+          "heat",
+          "bar"
+        ],
+        "role": "Employee",
+        "lines": [
+          "Welcome to Starbrrrs. Buying or selling?"
+        ]
+      },
+      {
+        "id": "shop2",
+        "x": -6,
+        "s": 19,
+        "y": 0,
+        "kind": "shop",
+        "name": "Mountain Eh?",
+        "stock": [
+          "anorak",
+          "parka",
+          "haul",
+          "mitts",
+          "thermal",
+          "hikers",
+          "fleece",
+          "down",
+          "shell",
+          "boots",
+          "spikes",
+          "pack",
+          "axe",
+          "rope",
+          "clip",
+          "gloves",
+          "laser"
+        ],
+        "role": "Employee",
+        "lines": [
+          "Welcome to Mountain Eh?. Buying or selling?"
+        ]
+      },
+      {
+        "id": "shop3",
+        "x": 6,
+        "s": 19,
+        "y": 0,
+        "kind": "shop",
+        "name": "Trader Snows",
+        "stock": [
+          "visor",
+          "beanie",
+          "scarf",
+          "o2",
+          "flare",
+          "med",
+          "goggles",
+          "hat",
+          "mask",
+          "shirt",
+          "pants",
+          "torch",
+          "cell",
+          "radio"
+        ],
+        "role": "Employee",
+        "lines": [
+          "Welcome to Trader Snows. Buying or selling?"
+        ]
+      },
+      {
+        "id": "visitor",
+        "x": 3,
+        "s": 7,
+        "y": 0,
+        "kind": "npc",
+        "name": "Robin",
+        "role": "Tourist",
+        "lines": [
+          "I paid extra for the glass floor. Now I can see the cable hanging loose."
+        ]
+      },
+      {
+        "id": "hip",
+        "x": -3,
+        "s": 19,
+        "y": 0,
+        "kind": "npc",
+        "name": "Sunny",
+        "role": "Hippie",
+        "lines": [
+          "My brother’s stranded near Camp IV. A yellow tent, just off the trail.",
+          "Give him this oxygen if you find him. I’ll make it worth your while."
+        ],
+        "give": {
+          "o2": 1
+        },
+        "side": "Find Sunny’s brother at Camp IV"
+      },
+      {
+        "id": "kit",
+        "x": 2,
+        "s": 27,
+        "y": 0,
+        "kind": "loot",
+        "name": "Emergency locker",
+        "loot": {
+          "axe": 1,
+          "rope": 1,
+          "clip": 1,
+          "flare": 2,
+          "bar": 1,
+          "cash": 50
+        }
+      },
+      {
+        "id": "teacher",
+        "x": 0,
+        "s": 42,
+        "y": 0,
+        "kind": "npc",
+        "name": "Baba Anand",
+        "role": "Shaman",
+        "lines": [
+          "The mountain is still here. All that broke is the shortcut.",
+          "Follow my feet. Jump over the ice seam, then grip the high ledge."
+        ]
+      },
+      {
+        "id": "jump",
+        "x": 0,
+        "s": 48,
+        "y": 0,
+        "kind": "hurdle",
+        "name": "Jump"
+      },
+      {
+        "id": "ledge",
+        "x": 0,
+        "s": 52,
+        "y": 0,
+        "kind": "climb",
+        "name": "Mantle the shelf",
+        "to": [
+          0,
+          54,
+          1.45
+        ],
+        "need": []
+      },
+      {
+        "id": "wall",
+        "x": 0,
+        "s": 78,
+        "y": 1.45,
+        "kind": "climb",
+        "name": "Ice axe climb",
+        "to": [
+          0,
+          80,
+          5
+        ],
+        "need": [
+          "axe"
+        ]
+      },
+      {
+        "id": "exit",
+        "x": 0,
+        "s": 90,
+        "y": 5,
+        "kind": "exit",
+        "name": "Continue descent"
+      },
+      {
+        "id": "archivist",
+        "x": -24.5,
+        "s": 36,
+        "y": 0,
+        "kind": "npc",
+        "name": "Nima",
+        "role": "Guide",
+        "lines": [
+          "On clear days you can see the shadow of Everest stretch all the way to the horizon."
+        ],
+        "route": [
+          [
+            -24.5,
+            37
+          ],
+          [
+            -24.5,
+            26
+          ]
+        ]
+      },
+      {
+        "id": "orbit",
+        "x": -18.5,
+        "s": 41,
+        "y": 0,
+        "kind": "loot",
+        "name": "Lost property",
+        "loot": {
+          "anorak": 1,
+          "cash": 40,
+          "coffee": 2
+        }
+      },
+      {
+        "id": "clerk",
+        "x": -2.9,
+        "s": 9,
+        "y": 0,
+        "kind": "npc",
+        "name": "Pasang",
+        "role": "Worker",
+        "lines": [
+          "Service staff are checking the north exit. Keep the centre aisle clear."
+        ],
+        "route": [
+          [
+            -2.9,
+            7
+          ],
+          [
+            -2.9,
+            15
+          ]
+        ],
+        "panic": 5
+      }
+    ],
+    "events": [
+      {
+        "id": "arrival",
+        "at": -3,
+        "actions": [
+          [
+            "say",
+            "Summit Express   •   Next stop, the roof of the world."
+          ],
+          [
+            "wait",
+            3
+          ],
+          [
+            "open",
+            "lift"
+          ],
+          [
+            "sound",
+            "bell"
+          ]
+        ]
+      },
+      {
+        "id": "failure",
+        "at": 5,
+        "actions": [
+          [
+            "shake",
+            1.1
+          ],
+          [
+            "sound",
+            "crack"
+          ],
+          [
+            "close",
+            "lift"
+          ],
+          [
+            "say",
+            "Emergency stop! All lifts offline. Take the north service trail."
+          ],
+          [
+            "complete",
+            "arrival"
+          ]
+        ]
+      },
+      {
+        "id": "jumpLesson",
+        "at": 43,
+        "actions": [
+          [
+            "say",
+            "Baba Anand   /   Run toward the low ridge and jump just before it."
+          ]
+        ],
+        "after": "teacher"
+      },
+      {
+        "id": "reachLesson",
+        "at": 48,
+        "actions": [
+          [
+            "say",
+            "Baba Anand   /   Come close, grip the face, then pull yourself up."
+          ]
+        ],
+        "after": "jump"
+      },
+      {
+        "id": "walkLesson",
+        "at": 53,
+        "actions": [
+          [
+            "say",
+            "Baba Anand   /   Eyes ahead. Take the beam at a walk."
+          ]
+        ],
+        "after": "ledge"
+      },
+      {
+        "id": "iceLesson",
+        "at": 71,
+        "actions": [
+          [
+            "say",
+            "Baba Anand   /   Plant your axe. Climb one hand at a time."
+          ]
+        ],
+        "after": "cross"
+      },
+      {
+        "id": "under",
+        "at": 60,
+        "actions": [
+          [
+            "complete",
+            "duck"
+          ]
+        ]
+      },
+      {
+        "id": "otherSide",
+        "at": 71,
+        "actions": [
+          [
+            "complete",
+            "cross"
+          ]
+        ]
+      }
+    ],
+    "goals": [
+      [
+        "arrival",
+        "Ride the Summit Express",
+        "Walk out when the doors open"
+      ],
+      [
+        "kit",
+        "Find the equipment locker",
+        "Collect the emergency kit"
+      ],
+      [
+        "teacher",
+        "Enter the ice cavern",
+        "Speak to Baba Anand"
+      ],
+      [
+        "jump",
+        "Jump the ice seam",
+        "Move forward + Space"
+      ],
+      [
+        "ledge",
+        "Mantle the shelf",
+        "E to grip  •  W to move"
+      ],
+      [
+        "duck",
+        "Duck under the ice",
+        "Hold C and walk forward"
+      ],
+      [
+        "cross",
+        "Cross the narrow span",
+        "Walk slowly and stay centred"
+      ],
+      [
+        "wall",
+        "Ice axe climb",
+        "E to grip  •  W to move"
+      ],
+      [
+        "exit",
+        "Find the descent route",
+        "Follow Baba to the flags"
+      ]
+    ],
+    "blocks": [
+      [
+        -28.46,
+        1.1,
+        33,
+        0.21,
+        2.2,
+        24
+      ],
+      [
+        -21.5,
+        1,
+        21,
+        14,
+        2,
+        0.21
+      ],
+      [
+        -21.5,
+        1,
+        45,
+        14,
+        2,
+        0.21
+      ],
+      [
+        -4.72,
+        0.27,
+        5.45,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        -4.72,
+        0.27,
+        15,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        -4.72,
+        0.27,
+        24.4,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        4.72,
+        0.27,
+        5.45,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        4.72,
+        0.27,
+        15,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        4.72,
+        0.27,
+        24.4,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        -2.5,
+        0.36,
+        0,
+        0.28,
+        0.72,
+        6
+      ],
+      [
+        -2.5,
+        2.7,
+        0,
+        0.2,
+        5,
+        6
+      ],
+      [
+        2.5,
+        0.36,
+        0,
+        0.28,
+        0.72,
+        6
+      ],
+      [
+        2.5,
+        2.7,
+        0,
+        0.2,
+        5,
+        6
+      ],
+      [
+        0,
+        2,
+        -3,
+        5,
+        4,
+        0.3
+      ],
+      [
+        -10,
+        0.36,
+        16,
+        0.28,
+        0.72,
+        26
+      ],
+      [
+        -10,
+        2.7,
+        16,
+        0.2,
+        5,
+        26
+      ],
+      [
+        10,
+        0.36,
+        16,
+        0.28,
+        0.72,
+        26
+      ],
+      [
+        10,
+        2.7,
+        16,
+        0.2,
+        5,
+        26
+      ],
+      [
+        -4.5,
+        3,
+        45,
+        0.22,
+        7,
+        16
+      ],
+      [
+        4.5,
+        3,
+        45,
+        0.22,
+        7,
+        16
+      ],
+      [
+        -4,
+        4.45,
+        58,
+        0.22,
+        7,
+        10
+      ],
+      [
+        4,
+        4.45,
+        58,
+        0.22,
+        7,
+        10
+      ],
+      [
+        -4.5,
+        4.45,
+        74.5,
+        0.22,
+        7,
+        9
+      ],
+      [
+        4.5,
+        4.45,
+        74.5,
+        0.22,
+        7,
+        9
+      ],
+      [
+        -5,
+        8,
+        86,
+        0.22,
+        7,
+        14
+      ],
+      [
+        5,
+        8,
+        86,
+        0.22,
+        7,
+        14
+      ],
+      [
+        -7.65,
+        0.5,
+        10,
+        1.12,
+        1,
+        6
+      ],
+      [
+        7.65,
+        0.5,
+        10,
+        1.12,
+        1,
+        6
+      ],
+      [
+        -7.65,
+        0.5,
+        19,
+        1.12,
+        1,
+        6
+      ],
+      [
+        7.65,
+        0.5,
+        19,
+        1.12,
+        1,
+        6
+      ],
+      [
+        0,
+        4.25,
+        59,
+        8,
+        3.08,
+        0.62
+      ],
+      [
+        -1.95,
+        2,
+        2.9,
+        1.1,
+        4,
+        0.33
+      ],
+      [
+        1.95,
+        2,
+        2.9,
+        1.1,
+        4,
+        0.33
+      ]
+    ],
+    "lights": [
+      [
+        3.88,
+        1.58,
+        30,
+        16759109
+      ],
+      [
+        -3.88,
+        1.58,
+        48.80000000000001,
+        16759109
+      ],
+      [
+        3.88,
+        1.58,
+        38,
+        16759109
+      ],
+      [
+        3.88,
+        1.58,
+        48.80000000000001,
+        16759109
+      ],
+      [
+        3.38,
+        3.0300000000000002,
+        54,
+        16759109
+      ],
+      [
+        -0.81,
+        3.0300000000000002,
+        63,
+        16759109
+      ],
+      [
+        -0.81,
+        3.0300000000000002,
+        70,
+        16759109
+      ],
+      [
+        0.81,
+        3.0300000000000002,
+        63,
+        16759109
+      ],
+      [
+        0.81,
+        3.0300000000000002,
+        70,
+        16759109
+      ],
+      [
+        3.88,
+        3.0300000000000002,
+        71,
+        16759109
+      ],
+      [
+        -4.38,
+        6.58,
+        90.80000000000001,
+        16759109
+      ],
+      [
+        4.38,
+        6.58,
+        80,
+        16759109
+      ],
+      [
+        4.38,
+        6.58,
+        90.80000000000001,
+        16759109
+      ]
+    ],
+    "signs": [
+      [
+        -21.5,
+        3.45,
+        38,
+        10,
+        1.27,
+        "ORBIT   /   OBSERVATION",
+        "#22236d",
+        0
+      ],
+      [
+        -6.3,
+        2.61,
+        31.3,
+        4,
+        0.74,
+        "◀   ORBIT DECK",
+        "#35378e",
+        0
+      ],
+      [
+        -6.03,
+        4.25,
+        12.5,
+        3.3,
+        0.62,
+        "BURGER  •  12",
+        "#72245e",
+        0
+      ],
+      [
+        6.03,
+        4.25,
+        12.5,
+        3.3,
+        0.62,
+        "HOT JAVA  •  9",
+        "#72245e",
+        0
+      ],
+      [
+        -6.03,
+        4.25,
+        21.5,
+        3.3,
+        0.62,
+        "ICE TOOLS",
+        "#72245e",
+        0
+      ],
+      [
+        6.03,
+        4.25,
+        21.5,
+        3.3,
+        0.62,
+        "TRAIL FOOD",
+        "#72245e",
+        0
+      ],
+      [
+        0,
+        2.79,
+        0.5,
+        3.2,
+        0.56,
+        "▲    SUMMIT   /   01",
+        "#20284c",
+        0
+      ],
+      [
+        0,
+        4.7,
+        7.5,
+        11,
+        1.55,
+        "SUMMIT PLAZA   /   8,848 m",
+        "#322580",
+        0
+      ],
+      [
+        -6.34,
+        2.92,
+        10,
+        6,
+        1.03,
+        "McAltitude",
+        "#c32435",
+        1.57
+      ],
+      [
+        -7.9,
+        2.92,
+        6.91,
+        3.1,
+        0.99,
+        "McAltitude",
+        "#c32435",
+        0
+      ],
+      [
+        6.34,
+        2.92,
+        10,
+        6,
+        1.03,
+        "Starbrrrs",
+        "#00745e",
+        -1.57
+      ],
+      [
+        7.9,
+        2.92,
+        6.91,
+        3.1,
+        0.99,
+        "Starbrrrs",
+        "#00745e",
+        0
+      ],
+      [
+        -6.34,
+        2.92,
+        19,
+        6,
+        1.03,
+        "Mountain Eh?",
+        "#194ca5",
+        1.57
+      ],
+      [
+        -7.9,
+        2.92,
+        15.91,
+        3.1,
+        0.99,
+        "Mountain Eh?",
+        "#194ca5",
+        0
+      ],
+      [
+        6.34,
+        2.92,
+        19,
+        6,
+        1.03,
+        "Trader Snows",
+        "#b32b47",
+        -1.57
+      ],
+      [
+        7.9,
+        2.92,
+        15.91,
+        3.1,
+        0.99,
+        "Trader Snows",
+        "#b32b47",
+        0
+      ],
+      [
+        0,
+        0.53,
+        52.6,
+        1.4,
+        0.32,
+        "▲   GRIP",
+        "#ad4817",
+        0
+      ],
+      [
+        0,
+        1.98,
+        78.6,
+        1.4,
+        0.32,
+        "▲   GRIP",
+        "#ad4817",
+        0
+      ],
+      [
+        0,
+        7.779999999999999,
+        90,
+        2.76,
+        0.56,
+        "▼   DESCENT",
+        "#17654e",
+        0
+      ],
+      [
+        0,
+        3.7,
+        58.9,
+        2.75,
+        0.52,
+        "▼   DUCK   /   C",
+        "#813320",
+        0
+      ]
+    ]
+  },
+  {
+    "name": "Summit Service Facilities",
+    "alt": 8742,
+    "weather": "Clear",
+    "model": "LVL_02_SummitFacilities",
+    "areas": [
+      {
+        "type": "plant",
+        "x": 0,
+        "a": -4,
+        "b": 20,
+        "w": 10,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "plant",
+        "x": 0,
+        "a": 20,
+        "b": 35,
+        "w": 6,
+        "y": 3,
+        "end": 3
+      },
+      {
+        "type": "plant",
+        "x": 0,
+        "a": 35,
+        "b": 56,
+        "w": 16,
+        "y": 3,
+        "end": 3
+      },
+      {
+        "type": "snow",
+        "x": 0,
+        "a": 56,
+        "b": 75,
+        "w": 7,
+        "y": 3,
+        "end": 7
+      },
+      {
+        "type": "snow",
+        "x": 9.5,
+        "a": 59,
+        "b": 67,
+        "w": 12,
+        "y": 3.63,
+        "end": 5.32,
+        "extension": true
+      },
+      {
+        "type": "snow",
+        "x": 20,
+        "a": 59,
+        "b": 67,
+        "w": 9,
+        "y": 3.63,
+        "end": 5.32,
+        "extension": true
+      },
+      {
+        "type": "snow",
+        "x": 20,
+        "a": 67,
+        "b": 80,
+        "w": 9,
+        "y": 5.32,
+        "end": 5.32,
+        "extension": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "cab",
+        "x": -3,
+        "s": 6,
+        "y": 0,
+        "kind": "loot",
+        "name": "Service locker",
+        "loot": {
+          "laser": 1,
+          "med": 1,
+          "torch": 1,
+          "cell": 2
+        }
+      },
+      {
+        "id": "engineer",
+        "x": 2,
+        "s": 13,
+        "y": 0,
+        "kind": "npc",
+        "name": "Pemba",
+        "role": "Worker",
+        "lines": [
+          "Lift brakes are gone. Divert the auxiliary circuit upstairs."
+        ]
+      },
+      {
+        "id": "ladder",
+        "x": 0,
+        "s": 19,
+        "y": 0,
+        "kind": "climb",
+        "name": "Climb the ladder",
+        "to": [
+          0,
+          21,
+          3
+        ],
+        "need": []
+      },
+      {
+        "id": "crate",
+        "x": -2,
+        "s": 40,
+        "y": 3,
+        "kind": "crate",
+        "name": "Move freight crate"
+      },
+      {
+        "id": "power",
+        "x": -5,
+        "s": 44,
+        "y": 3,
+        "kind": "switch",
+        "name": "Restore backup power"
+      },
+      {
+        "id": "plate",
+        "x": -2,
+        "s": 46,
+        "y": 3,
+        "kind": "plate",
+        "name": "Cargo switch"
+      },
+      {
+        "id": "shutter",
+        "x": 0,
+        "s": 54,
+        "y": 3,
+        "kind": "door",
+        "name": "Service shutter"
+      },
+      {
+        "id": "spare",
+        "x": 6,
+        "s": 50,
+        "y": 3,
+        "kind": "loot",
+        "name": "Field case",
+        "loot": {
+          "cash": 85,
+          "gloves": 1
+        }
+      },
+      {
+        "id": "exit",
+        "x": 0,
+        "s": 72,
+        "y": 6.368421052631579,
+        "kind": "exit",
+        "name": "Continue descent"
+      },
+      {
+        "id": "roof20_73",
+        "x": 20,
+        "s": 73,
+        "y": 5.32,
+        "kind": "roof",
+        "name": "PUMP   02"
+      },
+      {
+        "id": "meter",
+        "x": 21.9,
+        "s": 75,
+        "y": 5.32,
+        "kind": "loot",
+        "name": "Station locker",
+        "loot": {
+          "mitts": 1,
+          "heat": 2
+        }
+      }
+    ],
+    "events": [
+      {
+        "id": "restore",
+        "at": 34,
+        "actions": [
+          [
+            "open",
+            "shutter"
+          ],
+          [
+            "sound",
+            "bell"
+          ],
+          [
+            "say",
+            "Power restored. North shutter open."
+          ]
+        ],
+        "after": "power"
+      }
+    ],
+    "goals": [
+      [
+        "cab",
+        "Raid the service locker",
+        "Retrieve the melting laser"
+      ],
+      [
+        "ladder",
+        "Climb the ladder",
+        "E to grip  •  W to move"
+      ],
+      [
+        "plate",
+        "Weigh down the switch",
+        "E at the crate • Push north"
+      ],
+      [
+        "power",
+        "Restart the grid",
+        "Use the west breaker"
+      ],
+      [
+        "exit",
+        "Find the descent route",
+        "Follow the yellow flags"
+      ]
+    ],
+    "blocks": [
+      [
+        16.55,
+        6.9,
+        73,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        17.740000000000002,
+        6.9,
+        69,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        23.45,
+        6.9,
+        73,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        22.259999999999998,
+        6.9,
+        69,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        20,
+        6.92,
+        77,
+        7,
+        3.2,
+        0.26
+      ],
+      [
+        -5,
+        0.36,
+        8,
+        0.28,
+        0.72,
+        24
+      ],
+      [
+        -5,
+        2.7,
+        8,
+        0.2,
+        5,
+        24
+      ],
+      [
+        5,
+        0.36,
+        8,
+        0.28,
+        0.72,
+        24
+      ],
+      [
+        5,
+        2.7,
+        8,
+        0.2,
+        5,
+        24
+      ],
+      [
+        0,
+        2,
+        -4,
+        10,
+        4,
+        0.3
+      ],
+      [
+        -3,
+        3.36,
+        27.5,
+        0.28,
+        0.72,
+        15
+      ],
+      [
+        -3,
+        5.7,
+        27.5,
+        0.2,
+        5,
+        15
+      ],
+      [
+        3,
+        3.36,
+        27.5,
+        0.28,
+        0.72,
+        15
+      ],
+      [
+        3,
+        5.7,
+        27.5,
+        0.2,
+        5,
+        15
+      ],
+      [
+        -8,
+        3.36,
+        45.5,
+        0.28,
+        0.72,
+        21
+      ],
+      [
+        -8,
+        5.7,
+        45.5,
+        0.2,
+        5,
+        21
+      ],
+      [
+        8,
+        3.36,
+        45.5,
+        0.28,
+        0.72,
+        21
+      ],
+      [
+        8,
+        5.7,
+        45.5,
+        0.2,
+        5,
+        21
+      ],
+      [
+        -4.7,
+        5,
+        54,
+        6.6,
+        4,
+        0.33
+      ],
+      [
+        4.7,
+        5,
+        54,
+        6.6,
+        4,
+        0.33
+      ]
+    ],
+    "lights": [
+      [
+        20,
+        7.92,
+        73,
+        16759866
+      ],
+      [
+        -2.88,
+        7.064210526315792,
+        67.80000000000001,
+        16759109
+      ],
+      [
+        2.88,
+        4.7905263157894735,
+        57,
+        16759109
+      ]
+    ],
+    "signs": [
+      [
+        20,
+        8.64,
+        68.45,
+        4.4,
+        0.72,
+        "PUMP   02",
+        "#862e38",
+        0
+      ],
+      [
+        0,
+        2.79,
+        -0.5,
+        3.2,
+        0.56,
+        "NORTH   •   SERVICE",
+        "#20284c",
+        0
+      ],
+      [
+        0,
+        5.79,
+        23.5,
+        3.2,
+        0.56,
+        "NORTH   •   SERVICE",
+        "#20284c",
+        0
+      ],
+      [
+        0,
+        5.79,
+        38.5,
+        3.2,
+        0.56,
+        "NORTH   •   SERVICE",
+        "#20284c",
+        0
+      ],
+      [
+        0,
+        0.53,
+        19.6,
+        1.4,
+        0.32,
+        "▲   GRIP",
+        "#ad4817",
+        0
+      ],
+      [
+        -2,
+        4.61,
+        47.43,
+        2.2,
+        0.42,
+        "CARGO   /   01",
+        "#9b4924",
+        0
+      ],
+      [
+        0,
+        9.148421052631578,
+        72,
+        2.76,
+        0.56,
+        "▼   DESCENT",
+        "#17654e",
+        0
+      ]
+    ]
+  },
+  {
+    "name": "South Summit Ridge",
+    "alt": 8749,
+    "weather": "Clear",
+    "model": "LVL_03_SouthSummitRidge",
+    "areas": [
+      {
+        "type": "snow",
+        "x": 0,
+        "a": -5,
+        "b": 14,
+        "w": 11,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "ice",
+        "x": 1,
+        "a": 14,
+        "b": 30,
+        "w": 5,
+        "y": 0,
+        "end": -3
+      },
+      {
+        "type": "snow",
+        "x": 3,
+        "a": 30,
+        "b": 45,
+        "w": 12,
+        "y": -3,
+        "end": -3
+      },
+      {
+        "type": "bridge",
+        "x": 3,
+        "a": 45,
+        "b": 61,
+        "w": 1.8,
+        "y": -3,
+        "end": -3
+      },
+      {
+        "type": "snow",
+        "x": 2,
+        "a": 61,
+        "b": 80,
+        "w": 10,
+        "y": -3,
+        "end": -5
+      },
+      {
+        "type": "snow",
+        "x": 0,
+        "a": 80,
+        "b": 104,
+        "w": 8,
+        "y": -5,
+        "end": -5
+      },
+      {
+        "type": "snow",
+        "x": -8,
+        "a": 33,
+        "b": 41,
+        "w": 10,
+        "y": -3,
+        "end": -3,
+        "extension": true
+      },
+      {
+        "type": "snow",
+        "x": -15,
+        "a": 33,
+        "b": 41,
+        "w": 4,
+        "y": -3,
+        "end": -3,
+        "extension": true
+      },
+      {
+        "type": "snow",
+        "x": -14,
+        "a": 41,
+        "b": 48,
+        "w": 6,
+        "y": -3,
+        "end": 1,
+        "extension": true
+      },
+      {
+        "type": "cave",
+        "x": -14,
+        "a": 48,
+        "b": 57,
+        "w": 6,
+        "y": 1,
+        "end": 1,
+        "extension": true
+      },
+      {
+        "type": "snow",
+        "x": -14,
+        "a": 57,
+        "b": 66,
+        "w": 6,
+        "y": 1,
+        "end": -3.6,
+        "extension": true
+      },
+      {
+        "type": "snow",
+        "x": -14,
+        "a": 66,
+        "b": 71,
+        "w": 6,
+        "y": -3.6,
+        "end": -3.6,
+        "extension": true
+      },
+      {
+        "type": "snow",
+        "x": -7,
+        "a": 66,
+        "b": 71,
+        "w": 8,
+        "y": -3.6,
+        "end": -4.05,
+        "extension": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "emergencyLaser",
+        "x": -4,
+        "s": 4,
+        "y": 0,
+        "kind": "loot",
+        "name": "Repair kit",
+        "loot": {
+          "laser": 1
+        }
+      },
+      {
+        "id": "bag",
+        "x": -4,
+        "s": 9,
+        "y": 0,
+        "kind": "loot",
+        "name": "Frozen pack",
+        "loot": {
+          "goggles": 1,
+          "heat": 1,
+          "water": 1
+        }
+      },
+      {
+        "id": "shelter",
+        "x": 6,
+        "s": 37,
+        "y": -3,
+        "kind": "tent",
+        "name": "Ridge bivouac"
+      },
+      {
+        "id": "warm",
+        "x": 6,
+        "s": 38,
+        "y": -3,
+        "kind": "loot",
+        "name": "Field case",
+        "loot": {
+          "coffee": 2
+        }
+      },
+      {
+        "id": "fault",
+        "x": 0,
+        "s": 83,
+        "y": -5,
+        "kind": "ice",
+        "name": "Melt the ice fault",
+        "need": [
+          "laser"
+        ]
+      },
+      {
+        "id": "exit",
+        "x": 0,
+        "s": 101,
+        "y": -5,
+        "kind": "exit",
+        "name": "Continue descent"
+      },
+      {
+        "id": "pass",
+        "x": -14,
+        "s": 52,
+        "y": 1,
+        "kind": "loot",
+        "name": "Survey pack",
+        "loot": {
+          "parka": 1,
+          "water": 1,
+          "cash": 65
+        }
+      },
+      {
+        "id": "surveyor",
+        "x": -0.7,
+        "s": 35,
+        "y": -3,
+        "kind": "npc",
+        "name": "Mira",
+        "role": "Guide",
+        "lines": [
+          "I dropped my survey notes on a high shelf west of here.",
+          "Find my pack inside the tunnel and bring the notes back."
+        ],
+        "route": null,
+        "job": {
+          "title": "Trace the west tunnel",
+          "find": "pass",
+          "reward": {
+            "visor": 1,
+            "cash": 110
+          }
+        }
+      },
+      {
+        "id": "lost",
+        "x": -3.1,
+        "y": 0,
+        "s": 10,
+        "kind": "fallen",
+        "role": "Injured",
+        "name": "Frozen climber"
+      }
+    ],
+    "events": [
+      {
+        "id": "wind",
+        "at": 18,
+        "actions": [
+          [
+            "weather",
+            "Light snow"
+          ],
+          [
+            "say",
+            "Crosswind! Ease off sprint on the ice."
+          ]
+        ]
+      }
+    ],
+    "goals": [
+      [
+        "fault",
+        "Clear the south ridge",
+        "Use the laser at the fault"
+      ],
+      [
+        "exit",
+        "Find the descent route",
+        "Follow the yellow flags"
+      ]
+    ],
+    "blocks": [
+      [
+        4,
+        -2,
+        37,
+        0.13,
+        2,
+        5
+      ],
+      [
+        8,
+        -2,
+        37,
+        0.13,
+        2,
+        5
+      ]
+    ],
+    "lights": [
+      [
+        -15,
+        2.58,
+        49,
+        16759109
+      ],
+      [
+        -4.88,
+        1.58,
+        6.800000000000001,
+        16759109
+      ],
+      [
+        4.88,
+        1.58,
+        -4,
+        16759109
+      ],
+      [
+        4.88,
+        1.58,
+        6.800000000000001,
+        16759109
+      ],
+      [
+        -0.8799999999999999,
+        -0.6324999999999994,
+        25.799999999999997,
+        16759109
+      ],
+      [
+        2.88,
+        1.3925,
+        15,
+        16759109
+      ],
+      [
+        2.88,
+        -0.6324999999999994,
+        25.799999999999997,
+        16759109
+      ],
+      [
+        8.379999999999999,
+        -1.42,
+        31,
+        16759109
+      ],
+      [
+        8.379999999999999,
+        -1.42,
+        41.80000000000001,
+        16759109
+      ],
+      [
+        2.028,
+        -1.42,
+        45,
+        16759109
+      ],
+      [
+        2.028,
+        -1.42,
+        61,
+        16759109
+      ],
+      [
+        3.972,
+        -1.42,
+        45,
+        16759109
+      ],
+      [
+        3.972,
+        -1.42,
+        61,
+        16759109
+      ],
+      [
+        6.38,
+        -1.5252631578947367,
+        62,
+        16759109
+      ],
+      [
+        6.38,
+        -2.662105263157896,
+        72.80000000000001,
+        16759109
+      ],
+      [
+        -3.38,
+        -3.42,
+        91.80000000000001,
+        16759109
+      ],
+      [
+        -3.38,
+        -3.42,
+        102.60000000000002,
+        16759109
+      ],
+      [
+        3.38,
+        -3.42,
+        81,
+        16759109
+      ],
+      [
+        3.38,
+        -3.42,
+        91.80000000000001,
+        16759109
+      ],
+      [
+        3.38,
+        -3.42,
+        102.60000000000002,
+        16759109
+      ],
+      [
+        6,
+        -1.3,
+        37,
+        16759109
+      ]
+    ],
+    "signs": [
+      [
+        6,
+        -0.6299999999999999,
+        34.45,
+        3,
+        0.53,
+        "✚   SHELTER",
+        "#bc4416",
+        0
+      ],
+      [
+        0,
+        -2.22,
+        101,
+        2.76,
+        0.56,
+        "▼   DESCENT",
+        "#17654e",
+        0
+      ]
+    ]
+  },
+  {
+    "name": "Death Zone",
+    "alt": 8000,
+    "weather": "Light snow",
+    "model": "LVL_04_DeathZone",
+    "areas": [
+      {
+        "type": "deep",
+        "x": 0,
+        "a": -3,
+        "b": 20,
+        "w": 9,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "snow",
+        "x": 0,
+        "a": 20,
+        "b": 53,
+        "w": 22,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "ice",
+        "x": -3,
+        "a": 53,
+        "b": 70,
+        "w": 7,
+        "y": 0,
+        "end": -4
+      },
+      {
+        "type": "snow",
+        "x": -4,
+        "a": 70,
+        "b": 94,
+        "w": 12,
+        "y": -4,
+        "end": -4
+      },
+      {
+        "type": "snow",
+        "x": -21,
+        "a": 22,
+        "b": 52,
+        "w": 20,
+        "y": 0,
+        "end": 0,
+        "extension": true
+      },
+      {
+        "type": "snow",
+        "x": 21,
+        "a": 22,
+        "b": 52,
+        "w": 20,
+        "y": 0,
+        "end": 0,
+        "extension": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "camp-1",
+        "x": -7,
+        "s": 31,
+        "y": 0,
+        "kind": "tent",
+        "name": "Camp IV"
+      },
+      {
+        "id": "camp1",
+        "x": 7,
+        "s": 31,
+        "y": 0,
+        "kind": "tent",
+        "name": "Camp IV"
+      },
+      {
+        "id": "aid",
+        "x": -7,
+        "s": 32,
+        "y": 0,
+        "kind": "loot",
+        "name": "Expedition pack",
+        "loot": {
+          "o2": 3,
+          "med": 2,
+          "down": 1,
+          "cash": 80
+        }
+      },
+      {
+        "id": "brother",
+        "x": 7,
+        "s": 32,
+        "y": 0,
+        "kind": "npc",
+        "name": "Kiran",
+        "role": "Injured",
+        "lines": [
+          "My mask is icing up. Do you have oxygen?",
+          "Thank you. There’s a dry route down to the old hotel."
+        ],
+        "need": [
+          "o2"
+        ],
+        "give": {
+          "cash": 90
+        },
+        "act": "rescue"
+      },
+      {
+        "id": "exit",
+        "x": -4,
+        "s": 91,
+        "y": -4,
+        "kind": "exit",
+        "name": "Continue descent"
+      },
+      {
+        "id": "camp-1tent-1",
+        "x": -24.75,
+        "s": 32,
+        "y": 0,
+        "kind": "tent",
+        "name": "Bivouac"
+      },
+      {
+        "id": "camp-1tent1",
+        "x": -15.25,
+        "s": 32,
+        "y": 0,
+        "kind": "tent",
+        "name": "Bivouac"
+      },
+      {
+        "id": "roof-21_45",
+        "x": -21,
+        "s": 45,
+        "y": 0,
+        "kind": "roof",
+        "name": "RADIO   04"
+      },
+      {
+        "id": "hut-1",
+        "x": -19.1,
+        "s": 47,
+        "y": 0,
+        "kind": "loot",
+        "name": "Station locker",
+        "loot": {
+          "radio": 1,
+          "heat": 2,
+          "parka": 1
+        }
+      },
+      {
+        "id": "camp1tent-1",
+        "x": 15.25,
+        "s": 32,
+        "y": 0,
+        "kind": "tent",
+        "name": "Bivouac"
+      },
+      {
+        "id": "camp1tent1",
+        "x": 24.75,
+        "s": 32,
+        "y": 0,
+        "kind": "tent",
+        "name": "Bivouac"
+      },
+      {
+        "id": "roof21_45",
+        "x": 21,
+        "s": 45,
+        "y": 0,
+        "kind": "roof",
+        "name": "INFIRMARY"
+      },
+      {
+        "id": "hut1",
+        "x": 22.9,
+        "s": 47,
+        "y": 0,
+        "kind": "loot",
+        "name": "Station locker",
+        "loot": {
+          "med": 3,
+          "water": 2
+        }
+      },
+      {
+        "id": "nurse",
+        "x": 16,
+        "s": 41,
+        "y": 0,
+        "kind": "npc",
+        "name": "Dr. Sen",
+        "role": "Rescue",
+        "lines": [
+          "Our expedition log is in the west radio hut.",
+          "Bring it to the infirmary. I need a count of everyone still up here."
+        ],
+        "route": null,
+        "job": {
+          "title": "Recover the radio log",
+          "find": "hut-1",
+          "reward": {
+            "haul": 1,
+            "cash": 100
+          }
+        }
+      },
+      {
+        "id": "cook",
+        "x": -18,
+        "s": 27,
+        "y": 0,
+        "kind": "npc",
+        "name": "Lhakpa",
+        "role": "Worker",
+        "lines": [
+          "The red lamps are heaters. The orange tents are where you can rest."
+        ],
+        "route": [
+          [
+            -18,
+            26
+          ],
+          [
+            -12,
+            26
+          ]
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "slide",
+        "at": 53,
+        "actions": [
+          [
+            "say",
+            "Avalanche! Run for the lower basin."
+          ],
+          [
+            "shake",
+            2
+          ],
+          [
+            "sound",
+            "crack"
+          ],
+          [
+            "rocks",
+            5
+          ]
+        ]
+      }
+    ],
+    "goals": [
+      [
+        "brother",
+        "Rescue the climber",
+        "Bring O₂ from the west tent"
+      ],
+      [
+        "exit",
+        "Find the descent route",
+        "Follow the yellow flags"
+      ]
+    ],
+    "blocks": [
+      [
+        -24.45,
+        1.58,
+        45,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        -23.259999999999998,
+        1.58,
+        41,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        -17.55,
+        1.58,
+        45,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        -18.740000000000002,
+        1.58,
+        41,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        -21,
+        1.6,
+        49,
+        7,
+        3.2,
+        0.26
+      ],
+      [
+        17.55,
+        1.58,
+        45,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        18.740000000000002,
+        1.58,
+        41,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        24.45,
+        1.58,
+        45,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        23.259999999999998,
+        1.58,
+        41,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        21,
+        1.6,
+        49,
+        7,
+        3.2,
+        0.26
+      ],
+      [
+        -9,
+        1,
+        31,
+        0.13,
+        2,
+        5
+      ],
+      [
+        -5,
+        1,
+        31,
+        0.13,
+        2,
+        5
+      ],
+      [
+        5,
+        1,
+        31,
+        0.13,
+        2,
+        5
+      ],
+      [
+        9,
+        1,
+        31,
+        0.13,
+        2,
+        5
+      ],
+      [
+        -26.75,
+        1,
+        32,
+        0.13,
+        2,
+        5
+      ],
+      [
+        -22.75,
+        1,
+        32,
+        0.13,
+        2,
+        5
+      ],
+      [
+        -17.25,
+        1,
+        32,
+        0.13,
+        2,
+        5
+      ],
+      [
+        -13.25,
+        1,
+        32,
+        0.13,
+        2,
+        5
+      ],
+      [
+        13.25,
+        1,
+        32,
+        0.13,
+        2,
+        5
+      ],
+      [
+        17.25,
+        1,
+        32,
+        0.13,
+        2,
+        5
+      ],
+      [
+        22.75,
+        1,
+        32,
+        0.13,
+        2,
+        5
+      ],
+      [
+        26.75,
+        1,
+        32,
+        0.13,
+        2,
+        5
+      ]
+    ],
+    "lights": [
+      [
+        -21.7,
+        1.58,
+        32,
+        16759109
+      ],
+      [
+        -18.3,
+        1.58,
+        32,
+        16759109
+      ],
+      [
+        -20,
+        0.96,
+        32,
+        16745264
+      ],
+      [
+        -21,
+        2.6,
+        45,
+        16759866
+      ],
+      [
+        18.3,
+        1.58,
+        32,
+        16759109
+      ],
+      [
+        21.7,
+        1.58,
+        32,
+        16759109
+      ],
+      [
+        20,
+        0.96,
+        32,
+        16745264
+      ],
+      [
+        21,
+        2.6,
+        45,
+        16759866
+      ],
+      [
+        -3.88,
+        1.58,
+        8.8,
+        16759109
+      ],
+      [
+        -3.88,
+        1.58,
+        19.599999999999998,
+        16759109
+      ],
+      [
+        3.88,
+        1.58,
+        -2,
+        16759109
+      ],
+      [
+        3.88,
+        1.58,
+        8.8,
+        16759109
+      ],
+      [
+        3.88,
+        1.58,
+        19.599999999999998,
+        16759109
+      ],
+      [
+        -5.88,
+        -1.1964705882352966,
+        64.80000000000001,
+        16759109
+      ],
+      [
+        -0.1200000000000001,
+        1.3447058823529412,
+        54,
+        16759109
+      ],
+      [
+        -0.1200000000000001,
+        -1.1964705882352966,
+        64.80000000000001,
+        16759109
+      ],
+      [
+        -9.379999999999999,
+        -2.42,
+        81.80000000000001,
+        16759109
+      ],
+      [
+        -9.379999999999999,
+        -2.42,
+        92.60000000000002,
+        16759109
+      ],
+      [
+        1.38,
+        -2.42,
+        71,
+        16759109
+      ],
+      [
+        1.38,
+        -2.42,
+        81.80000000000001,
+        16759109
+      ],
+      [
+        1.38,
+        -2.42,
+        92.60000000000002,
+        16759109
+      ],
+      [
+        -7,
+        1.7,
+        31,
+        16759109
+      ],
+      [
+        7,
+        1.7,
+        31,
+        16759109
+      ],
+      [
+        -24.75,
+        1.7,
+        32,
+        16759109
+      ],
+      [
+        -15.25,
+        1.7,
+        32,
+        16759109
+      ],
+      [
+        15.25,
+        1.7,
+        32,
+        16759109
+      ],
+      [
+        24.75,
+        1.7,
+        32,
+        16759109
+      ]
+    ],
+    "signs": [
+      [
+        -21,
+        3.32,
+        40.45,
+        4.4,
+        0.72,
+        "RADIO   04",
+        "#862e38",
+        0
+      ],
+      [
+        21,
+        3.32,
+        40.45,
+        4.4,
+        0.72,
+        "INFIRMARY",
+        "#862e38",
+        0
+      ],
+      [
+        -7,
+        2.37,
+        28.45,
+        3,
+        0.53,
+        "✚   SHELTER",
+        "#bc4416",
+        0
+      ],
+      [
+        7,
+        2.37,
+        28.45,
+        3,
+        0.53,
+        "✚   SHELTER",
+        "#bc4416",
+        0
+      ],
+      [
+        -4,
+        -1.2200000000000002,
+        91,
+        2.76,
+        0.56,
+        "▼   DESCENT",
+        "#17654e",
+        0
+      ],
+      [
+        -24.75,
+        2.37,
+        29.45,
+        3,
+        0.53,
+        "✚   SHELTER",
+        "#bc4416",
+        0
+      ],
+      [
+        -15.25,
+        2.37,
+        29.45,
+        3,
+        0.53,
+        "✚   SHELTER",
+        "#bc4416",
+        0
+      ],
+      [
+        15.25,
+        2.37,
+        29.45,
+        3,
+        0.53,
+        "✚   SHELTER",
+        "#bc4416",
+        0
+      ],
+      [
+        24.75,
+        2.37,
+        29.45,
+        3,
+        0.53,
+        "✚   SHELTER",
+        "#bc4416",
+        0
+      ]
+    ]
+  },
+  {
+    "name": "High Altitude Resort",
+    "alt": 7400,
+    "weather": "Night",
+    "model": "LVL_05_HighAltitudeResort",
+    "areas": [
+      {
+        "type": "mall",
+        "x": 0,
+        "a": -4,
+        "b": 32,
+        "w": 20,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "plant",
+        "x": 0,
+        "a": 32,
+        "b": 49,
+        "w": 8,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "mall",
+        "x": 0,
+        "a": 49,
+        "b": 72,
+        "w": 16,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "steel",
+        "x": -13,
+        "a": 49,
+        "b": 56,
+        "w": 10,
+        "y": 0,
+        "end": 0,
+        "extension": true
+      },
+      {
+        "type": "hut",
+        "x": -25,
+        "a": 41,
+        "b": 65,
+        "w": 14,
+        "y": 0,
+        "end": 0,
+        "extension": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "shop0",
+        "x": -6,
+        "s": 8,
+        "y": 0,
+        "kind": "shop",
+        "name": "McAltitude",
+        "stock": [
+          "bar",
+          "water",
+          "coffee"
+        ],
+        "role": "Employee",
+        "lines": [
+          "Welcome to McAltitude. Buying or selling?"
+        ]
+      },
+      {
+        "id": "shop1",
+        "x": 6,
+        "s": 8,
+        "y": 0,
+        "kind": "shop",
+        "name": "Starbrrrs",
+        "stock": [
+          "coffee",
+          "heat",
+          "bar"
+        ],
+        "role": "Employee",
+        "lines": [
+          "Welcome to Starbrrrs. Buying or selling?"
+        ]
+      },
+      {
+        "id": "shop2",
+        "x": -6,
+        "s": 17,
+        "y": 0,
+        "kind": "shop",
+        "name": "Mountain Eh?",
+        "stock": [
+          "anorak",
+          "parka",
+          "haul",
+          "mitts",
+          "thermal",
+          "hikers",
+          "fleece",
+          "down",
+          "shell",
+          "boots",
+          "spikes",
+          "pack",
+          "axe",
+          "rope",
+          "clip",
+          "gloves",
+          "laser"
+        ],
+        "role": "Employee",
+        "lines": [
+          "Welcome to Mountain Eh?. Buying or selling?"
+        ]
+      },
+      {
+        "id": "shop3",
+        "x": 6,
+        "s": 17,
+        "y": 0,
+        "kind": "shop",
+        "name": "Trader Snows",
+        "stock": [
+          "visor",
+          "beanie",
+          "scarf",
+          "o2",
+          "flare",
+          "med",
+          "goggles",
+          "hat",
+          "mask",
+          "shirt",
+          "pants",
+          "torch",
+          "cell",
+          "radio"
+        ],
+        "role": "Employee",
+        "lines": [
+          "Welcome to Trader Snows. Buying or selling?"
+        ]
+      },
+      {
+        "id": "concierge",
+        "x": 1,
+        "s": 25,
+        "y": 0,
+        "kind": "npc",
+        "name": "Isha",
+        "role": "Employee",
+        "lines": [
+          "Someone barricaded the laundry. Get the override key from the guard.",
+          "He’ll swing first. Block with the right mouse button and counter."
+        ]
+      },
+      {
+        "id": "guard",
+        "x": 0,
+        "s": 42,
+        "y": 0,
+        "kind": "enemy",
+        "name": "Raider",
+        "role": "HostileSurvivor"
+      },
+      {
+        "id": "lobby",
+        "x": 0,
+        "s": 48,
+        "y": 0,
+        "kind": "door",
+        "name": "Locked gate"
+      },
+      {
+        "id": "safe",
+        "x": -6,
+        "s": 60,
+        "y": 0,
+        "kind": "loot",
+        "name": "Field case",
+        "loot": {
+          "cash": 120,
+          "spikes": 1
+        }
+      },
+      {
+        "id": "exit",
+        "x": 0,
+        "s": 69,
+        "y": 0,
+        "kind": "exit",
+        "name": "Continue descent"
+      },
+      {
+        "id": "archivist",
+        "x": -28,
+        "s": 56,
+        "y": 0,
+        "kind": "npc",
+        "name": "Nima",
+        "role": "Guide",
+        "lines": [
+          "On clear days you can see the shadow of Everest stretch all the way to the horizon."
+        ],
+        "route": [
+          [
+            -28,
+            57
+          ],
+          [
+            -28,
+            46
+          ]
+        ]
+      },
+      {
+        "id": "orbit",
+        "x": -22,
+        "s": 61,
+        "y": 0,
+        "kind": "loot",
+        "name": "Lost property",
+        "loot": {
+          "anorak": 1,
+          "cash": 40,
+          "coffee": 2
+        }
+      },
+      {
+        "id": "clerk",
+        "x": -2.9,
+        "s": 9,
+        "y": 0,
+        "kind": "npc",
+        "name": "Pasang",
+        "role": "Worker",
+        "lines": [
+          "Service staff are checking the north exit. Keep the centre aisle clear."
+        ],
+        "route": [
+          [
+            -2.9,
+            7
+          ],
+          [
+            -2.9,
+            15
+          ]
+        ],
+        "panic": 38
+      },
+      {
+        "id": "guest",
+        "x": 3,
+        "s": 54,
+        "y": 0,
+        "kind": "npc",
+        "name": "Rio",
+        "role": "Tourist",
+        "lines": [
+          "I spent three nights sleeping in a hot tub with no water."
+        ],
+        "route": [
+          [
+            3,
+            54
+          ],
+          [
+            3,
+            65
+          ]
+        ]
+      },
+      {
+        "id": "porter",
+        "x": -4,
+        "s": 8,
+        "y": 0,
+        "kind": "npc",
+        "name": "Mai",
+        "role": "Worker",
+        "lines": [
+          "There’s a key in lost property on the observation deck past laundry.",
+          "Bring it back and I’ll fit you for a new climbing vest."
+        ],
+        "route": null,
+        "job": {
+          "title": "Find the luggage key",
+          "find": "orbit",
+          "reward": {
+            "fleece": 1,
+            "cash": 75
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "id": "unlock",
+        "at": 31,
+        "actions": [
+          [
+            "open",
+            "lobby"
+          ],
+          [
+            "say",
+            "Security override accepted."
+          ]
+        ],
+        "after": "guard"
+      }
+    ],
+    "goals": [
+      [
+        "concierge",
+        "Speak to reception",
+        "Find Isha"
+      ],
+      [
+        "guard",
+        "Recover the key",
+        "Strike with click • Hold right to block"
+      ],
+      [
+        "exit",
+        "Find the descent route",
+        "Follow the yellow flags"
+      ]
+    ],
+    "blocks": [
+      [
+        -31.96,
+        1.1,
+        53,
+        0.21,
+        2.2,
+        24
+      ],
+      [
+        -25,
+        1,
+        41,
+        14,
+        2,
+        0.21
+      ],
+      [
+        -25,
+        1,
+        65,
+        14,
+        2,
+        0.21
+      ],
+      [
+        -4.72,
+        0.27,
+        -1.5499999999999998,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        -4.72,
+        0.27,
+        8,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        -4.72,
+        0.27,
+        17.4,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        4.72,
+        0.27,
+        -1.5499999999999998,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        4.72,
+        0.27,
+        8,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        4.72,
+        0.27,
+        17.4,
+        0.72,
+        0.54,
+        1.78
+      ],
+      [
+        -10,
+        0.36,
+        14,
+        0.28,
+        0.72,
+        36
+      ],
+      [
+        -10,
+        2.7,
+        14,
+        0.2,
+        5,
+        36
+      ],
+      [
+        10,
+        0.36,
+        14,
+        0.28,
+        0.72,
+        36
+      ],
+      [
+        10,
+        2.7,
+        14,
+        0.2,
+        5,
+        36
+      ],
+      [
+        0,
+        2,
+        -4,
+        20,
+        4,
+        0.3
+      ],
+      [
+        -4,
+        0.36,
+        40.5,
+        0.28,
+        0.72,
+        17
+      ],
+      [
+        -4,
+        2.7,
+        40.5,
+        0.2,
+        5,
+        17
+      ],
+      [
+        4,
+        0.36,
+        40.5,
+        0.28,
+        0.72,
+        17
+      ],
+      [
+        4,
+        2.7,
+        40.5,
+        0.2,
+        5,
+        17
+      ],
+      [
+        -8,
+        0.36,
+        60.5,
+        0.28,
+        0.72,
+        23
+      ],
+      [
+        -8,
+        2.7,
+        60.5,
+        0.2,
+        5,
+        23
+      ],
+      [
+        8,
+        0.36,
+        60.5,
+        0.28,
+        0.72,
+        23
+      ],
+      [
+        8,
+        2.7,
+        60.5,
+        0.2,
+        5,
+        23
+      ],
+      [
+        -7.65,
+        0.5,
+        8,
+        1.12,
+        1,
+        6
+      ],
+      [
+        7.65,
+        0.5,
+        8,
+        1.12,
+        1,
+        6
+      ],
+      [
+        -7.65,
+        0.5,
+        17,
+        1.12,
+        1,
+        6
+      ],
+      [
+        7.65,
+        0.5,
+        17,
+        1.12,
+        1,
+        6
+      ],
+      [
+        -2.7,
+        2,
+        48,
+        2.6,
+        4,
+        0.33
+      ],
+      [
+        2.7,
+        2,
+        48,
+        2.6,
+        4,
+        0.33
+      ]
+    ],
+    "lights": [],
+    "signs": [
+      [
+        -25,
+        3.45,
+        58,
+        10,
+        1.27,
+        "ORBIT   /   OBSERVATION",
+        "#22236d",
+        0
+      ],
+      [
+        -9.8,
+        2.61,
+        51.3,
+        4,
+        0.74,
+        "◀   ORBIT DECK",
+        "#35378e",
+        0
+      ],
+      [
+        -6.03,
+        4.25,
+        10.5,
+        3.3,
+        0.62,
+        "BURGER  •  12",
+        "#72245e",
+        0
+      ],
+      [
+        6.03,
+        4.25,
+        10.5,
+        3.3,
+        0.62,
+        "HOT JAVA  •  9",
+        "#72245e",
+        0
+      ],
+      [
+        -6.03,
+        4.25,
+        19.5,
+        3.3,
+        0.62,
+        "ICE TOOLS",
+        "#72245e",
+        0
+      ],
+      [
+        6.03,
+        4.25,
+        19.5,
+        3.3,
+        0.62,
+        "TRAIL FOOD",
+        "#72245e",
+        0
+      ],
+      [
+        0,
+        4.7,
+        0.5,
+        11,
+        1.55,
+        "SKYLINE   /   HOTEL",
+        "#322580",
+        0
+      ],
+      [
+        0,
+        2.79,
+        35.5,
+        3.2,
+        0.56,
+        "NORTH   •   SERVICE",
+        "#20284c",
+        0
+      ],
+      [
+        0,
+        4.7,
+        53.5,
+        10.88,
+        1.55,
+        "SKYLINE   /   HOTEL",
+        "#322580",
+        0
+      ],
+      [
+        -6.34,
+        2.92,
+        8,
+        6,
+        1.03,
+        "McAltitude",
+        "#c32435",
+        1.57
+      ],
+      [
+        -7.9,
+        2.92,
+        4.91,
+        3.1,
+        0.99,
+        "McAltitude",
+        "#c32435",
+        0
+      ],
+      [
+        6.34,
+        2.92,
+        8,
+        6,
+        1.03,
+        "Starbrrrs",
+        "#00745e",
+        -1.57
+      ],
+      [
+        7.9,
+        2.92,
+        4.91,
+        3.1,
+        0.99,
+        "Starbrrrs",
+        "#00745e",
+        0
+      ],
+      [
+        -6.34,
+        2.92,
+        17,
+        6,
+        1.03,
+        "Mountain Eh?",
+        "#194ca5",
+        1.57
+      ],
+      [
+        -7.9,
+        2.92,
+        13.91,
+        3.1,
+        0.99,
+        "Mountain Eh?",
+        "#194ca5",
+        0
+      ],
+      [
+        6.34,
+        2.92,
+        17,
+        6,
+        1.03,
+        "Trader Snows",
+        "#b32b47",
+        -1.57
+      ],
+      [
+        7.9,
+        2.92,
+        13.91,
+        3.1,
+        0.99,
+        "Trader Snows",
+        "#b32b47",
+        0
+      ],
+      [
+        0,
+        2.78,
+        69,
+        2.76,
+        0.56,
+        "▼   DESCENT",
+        "#17654e",
+        0
+      ]
+    ]
+  },
+  {
+    "name": "Western Cwm",
+    "alt": 6400,
+    "weather": "Clear",
+    "model": "LVL_06_WesternCwm",
+    "areas": [
+      {
+        "type": "snow",
+        "x": 0,
+        "a": -3,
+        "b": 23,
+        "w": 13,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "ice",
+        "x": 2,
+        "a": 23,
+        "b": 41,
+        "w": 8,
+        "y": 0,
+        "end": -2
+      },
+      {
+        "type": "snow",
+        "x": 4,
+        "a": 41,
+        "b": 76,
+        "w": 17,
+        "y": -2,
+        "end": -2
+      },
+      {
+        "type": "deep",
+        "x": 5,
+        "a": 76,
+        "b": 96,
+        "w": 9,
+        "y": -2,
+        "end": -2
+      },
+      {
+        "type": "snow",
+        "x": 22,
+        "a": 42,
+        "b": 74,
+        "w": 19,
+        "y": -2,
+        "end": -2,
+        "extension": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "miner",
+        "x": -3,
+        "s": 11,
+        "y": 0,
+        "kind": "npc",
+        "name": "Jules",
+        "role": "Worker",
+        "lines": [
+          "The tunnel is buried. Carry a charge over the glacier. Walk, don’t jump."
+        ]
+      },
+      {
+        "id": "load",
+        "x": 2,
+        "s": 17,
+        "y": 0,
+        "kind": "cargo",
+        "name": "Carry nitroglycerin"
+      },
+      {
+        "id": "blast",
+        "x": 5,
+        "s": 67,
+        "y": -2,
+        "kind": "ice",
+        "name": "Place canister",
+        "need": [
+          "nitro"
+        ]
+      },
+      {
+        "id": "resupply",
+        "x": -2,
+        "s": 48,
+        "y": -2,
+        "kind": "loot",
+        "name": "Field case",
+        "loot": {
+          "rope": 1,
+          "clip": 1,
+          "spikes": 1,
+          "flare": 1
+        }
+      },
+      {
+        "id": "exit",
+        "x": 5,
+        "s": 93,
+        "y": -2,
+        "kind": "exit",
+        "name": "Continue descent"
+      },
+      {
+        "id": "researchtent-1",
+        "x": 17.25,
+        "s": 55,
+        "y": -2,
+        "kind": "tent",
+        "name": "Bivouac"
+      },
+      {
+        "id": "researchtent1",
+        "x": 26.75,
+        "s": 55,
+        "y": -2,
+        "kind": "tent",
+        "name": "Bivouac"
+      },
+      {
+        "id": "roof22_68",
+        "x": 22,
+        "s": 68,
+        "y": -2,
+        "kind": "roof",
+        "name": "ICE LAB"
+      },
+      {
+        "id": "research",
+        "x": 23.9,
+        "s": 70,
+        "y": -2,
+        "kind": "loot",
+        "name": "Station locker",
+        "loot": {
+          "visor": 1,
+          "gloves": 1,
+          "water": 2
+        }
+      },
+      {
+        "id": "observer",
+        "x": 20,
+        "s": 49,
+        "y": -2,
+        "kind": "npc",
+        "name": "Arjun",
+        "role": "Guide",
+        "lines": [
+          "The crack runs under the entire valley. I’ve been listening to it for weeks."
+        ],
+        "route": [
+          [
+            18,
+            48
+          ],
+          [
+            26,
+            48
+          ]
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "boom",
+        "at": 40,
+        "actions": [
+          [
+            "sound",
+            "crack"
+          ],
+          [
+            "shake",
+            1
+          ],
+          [
+            "rocks",
+            2
+          ]
+        ],
+        "after": "blast"
+      }
+    ],
+    "goals": [
+      [
+        "load",
+        "Collect the canister",
+        "Fragile cargo • Walk carefully"
+      ],
+      [
+        "blast",
+        "Clear the tunnel",
+        "Keep the canister intact"
+      ],
+      [
+        "exit",
+        "Find the descent route",
+        "Follow the yellow flags"
+      ]
+    ],
+    "blocks": [
+      [
+        18.55,
+        -0.41999999999999993,
+        68,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        19.740000000000002,
+        -0.41999999999999993,
+        64,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        25.45,
+        -0.41999999999999993,
+        68,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        24.259999999999998,
+        -0.41999999999999993,
+        64,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        22,
+        -0.3999999999999999,
+        72,
+        7,
+        3.2,
+        0.26
+      ],
+      [
+        15.25,
+        -1,
+        55,
+        0.13,
+        2,
+        5
+      ],
+      [
+        19.25,
+        -1,
+        55,
+        0.13,
+        2,
+        5
+      ],
+      [
+        24.75,
+        -1,
+        55,
+        0.13,
+        2,
+        5
+      ],
+      [
+        28.75,
+        -1,
+        55,
+        0.13,
+        2,
+        5
+      ]
+    ],
+    "lights": [
+      [
+        20.3,
+        -0.41999999999999993,
+        55,
+        16759109
+      ],
+      [
+        23.7,
+        -0.41999999999999993,
+        55,
+        16759109
+      ],
+      [
+        22,
+        -1.04,
+        55,
+        16745264
+      ],
+      [
+        22,
+        0.6000000000000001,
+        68,
+        16759866
+      ],
+      [
+        -5.88,
+        1.58,
+        8.8,
+        16759109
+      ],
+      [
+        -5.88,
+        1.58,
+        19.599999999999998,
+        16759109
+      ],
+      [
+        5.88,
+        1.58,
+        -2,
+        16759109
+      ],
+      [
+        5.88,
+        1.58,
+        8.8,
+        16759109
+      ],
+      [
+        5.88,
+        1.58,
+        19.599999999999998,
+        16759109
+      ],
+      [
+        -1.38,
+        0.2688888888888885,
+        34.800000000000004,
+        16759109
+      ],
+      [
+        5.38,
+        1.468888888888889,
+        24,
+        16759109
+      ],
+      [
+        5.38,
+        0.2688888888888885,
+        34.800000000000004,
+        16759109
+      ],
+      [
+        -3.88,
+        -0.41999999999999993,
+        52.80000000000001,
+        16759109
+      ],
+      [
+        -3.88,
+        -0.41999999999999993,
+        63.60000000000002,
+        16759109
+      ],
+      [
+        -3.88,
+        -0.41999999999999993,
+        71.70000000000003,
+        16759109
+      ],
+      [
+        1.12,
+        -0.41999999999999993,
+        87.80000000000001,
+        16759109
+      ],
+      [
+        8.879999999999999,
+        -0.41999999999999993,
+        77,
+        16759109
+      ],
+      [
+        8.879999999999999,
+        -0.41999999999999993,
+        87.80000000000001,
+        16759109
+      ],
+      [
+        17.25,
+        -0.30000000000000004,
+        55,
+        16759109
+      ],
+      [
+        26.75,
+        -0.30000000000000004,
+        55,
+        16759109
+      ]
+    ],
+    "signs": [
+      [
+        22,
+        1.3199999999999998,
+        63.45,
+        4.4,
+        0.72,
+        "ICE LAB",
+        "#862e38",
+        0
+      ],
+      [
+        5,
+        0.7799999999999998,
+        93,
+        2.76,
+        0.56,
+        "▼   DESCENT",
+        "#17654e",
+        0
+      ],
+      [
+        17.25,
+        0.3700000000000001,
+        52.45,
+        3,
+        0.53,
+        "✚   SHELTER",
+        "#bc4416",
+        0
+      ],
+      [
+        26.75,
+        0.3700000000000001,
+        52.45,
+        3,
+        0.53,
+        "✚   SHELTER",
+        "#bc4416",
+        0
+      ]
+    ]
+  },
+  {
+    "name": "Khumbu Icefall",
+    "alt": 5800,
+    "weather": "Light snow",
+    "model": "LVL_07_KhumbuIcefall",
+    "areas": [
+      {
+        "type": "snow",
+        "x": 0,
+        "a": -4,
+        "b": 19,
+        "w": 11,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "bridge",
+        "x": 0,
+        "a": 19,
+        "b": 39,
+        "w": 1.65,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "ice",
+        "x": 0,
+        "a": 39,
+        "b": 57,
+        "w": 11,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "snow",
+        "x": 0,
+        "a": 57,
+        "b": 78,
+        "w": 8,
+        "y": -6,
+        "end": -6
+      },
+      {
+        "type": "ice",
+        "x": 0,
+        "a": 78,
+        "b": 96,
+        "w": 10,
+        "y": -2,
+        "end": -2
+      },
+      {
+        "type": "snow",
+        "x": 12,
+        "a": 42,
+        "b": 55,
+        "w": 13,
+        "y": 0,
+        "end": 0,
+        "extension": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "rig",
+        "x": -3,
+        "s": 46,
+        "y": 0,
+        "kind": "loot",
+        "name": "Field case",
+        "loot": {
+          "rope": 1,
+          "clip": 1,
+          "spikes": 1,
+          "axe": 1,
+          "bar": 2
+        }
+      },
+      {
+        "id": "drop",
+        "x": 0,
+        "s": 56,
+        "y": 0,
+        "kind": "climb",
+        "name": "Rappel",
+        "to": [
+          0,
+          58,
+          -6
+        ],
+        "need": [
+          "rope",
+          "clip"
+        ]
+      },
+      {
+        "id": "steep",
+        "x": 0,
+        "s": 77,
+        "y": -6,
+        "kind": "climb",
+        "name": "Steep ice climb",
+        "to": [
+          0,
+          79,
+          -2
+        ],
+        "need": [
+          "spikes",
+          "axe"
+        ]
+      },
+      {
+        "id": "exit",
+        "x": 0,
+        "s": 93,
+        "y": -2,
+        "kind": "exit",
+        "name": "Continue descent"
+      },
+      {
+        "id": "roof13_50",
+        "x": 13,
+        "s": 50,
+        "y": 0,
+        "kind": "roof",
+        "name": "ROPE DEPOT"
+      },
+      {
+        "id": "rescuehut",
+        "x": 14.9,
+        "s": 52,
+        "y": 0,
+        "kind": "loot",
+        "name": "Station locker",
+        "loot": {
+          "shell": 1,
+          "rope": 1,
+          "clip": 1,
+          "bar": 2
+        }
+      }
+    ],
+    "events": [
+      {
+        "id": "crack",
+        "at": 19,
+        "actions": [
+          [
+            "say",
+            "The ladder is buckling! Cross in eight seconds."
+          ],
+          [
+            "sound",
+            "crack"
+          ],
+          [
+            "shake",
+            0.65
+          ],
+          [
+            "wait",
+            8
+          ],
+          [
+            "collapse",
+            "bridge"
+          ]
+        ]
+      }
+    ],
+    "goals": [
+      [
+        "drop",
+        "Rappel",
+        "E to grip  •  W to move"
+      ],
+      [
+        "steep",
+        "Steep ice climb",
+        "E to grip  •  W to move"
+      ],
+      [
+        "exit",
+        "Find the descent route",
+        "Follow the yellow flags"
+      ]
+    ],
+    "blocks": [
+      [
+        9.55,
+        1.58,
+        50,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        10.74,
+        1.58,
+        46,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        16.45,
+        1.58,
+        50,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        15.26,
+        1.58,
+        46,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        13,
+        1.6,
+        54,
+        7,
+        3.2,
+        0.26
+      ]
+    ],
+    "lights": [
+      [
+        13,
+        2.6,
+        50,
+        16759866
+      ],
+      [
+        -4.88,
+        1.58,
+        7.800000000000001,
+        16759109
+      ],
+      [
+        -4.88,
+        1.58,
+        18.599999999999998,
+        16759109
+      ],
+      [
+        4.88,
+        1.58,
+        -3,
+        16759109
+      ],
+      [
+        4.88,
+        1.58,
+        7.800000000000001,
+        16759109
+      ],
+      [
+        4.88,
+        1.58,
+        18.599999999999998,
+        16759109
+      ],
+      [
+        -0.891,
+        1.58,
+        19,
+        16759109
+      ],
+      [
+        -0.891,
+        1.58,
+        39,
+        16759109
+      ],
+      [
+        0.891,
+        1.58,
+        19,
+        16759109
+      ],
+      [
+        0.891,
+        1.58,
+        39,
+        16759109
+      ],
+      [
+        -4.88,
+        1.58,
+        50.80000000000001,
+        16759109
+      ],
+      [
+        4.88,
+        1.58,
+        40,
+        16759109
+      ],
+      [
+        -3.38,
+        -4.42,
+        68.80000000000001,
+        16759109
+      ],
+      [
+        3.38,
+        -4.42,
+        58,
+        16759109
+      ],
+      [
+        3.38,
+        -4.42,
+        68.80000000000001,
+        16759109
+      ],
+      [
+        -4.38,
+        -0.41999999999999993,
+        89.80000000000001,
+        16759109
+      ],
+      [
+        4.38,
+        -0.41999999999999993,
+        79,
+        16759109
+      ],
+      [
+        4.38,
+        -0.41999999999999993,
+        89.80000000000001,
+        16759109
+      ]
+    ],
+    "signs": [
+      [
+        13,
+        3.32,
+        45.45,
+        4.4,
+        0.72,
+        "ROPE DEPOT",
+        "#862e38",
+        0
+      ],
+      [
+        0,
+        0.53,
+        56.6,
+        1.4,
+        0.32,
+        "▼   ROPE",
+        "#ad4817",
+        0
+      ],
+      [
+        0,
+        -5.47,
+        77.6,
+        1.4,
+        0.32,
+        "▲   GRIP",
+        "#ad4817",
+        0
+      ],
+      [
+        0,
+        0.7799999999999998,
+        93,
+        2.76,
+        0.56,
+        "▼   DESCENT",
+        "#17654e",
+        0
+      ]
+    ]
+  },
+  {
+    "name": "Mountain Caverns",
+    "alt": 5364,
+    "weather": "Night",
+    "model": "LVL_08_MountainCaverns",
+    "areas": [
+      {
+        "type": "cave",
+        "x": 0,
+        "a": -4,
+        "b": 25,
+        "w": 12,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "cave",
+        "x": 2,
+        "a": 25,
+        "b": 45,
+        "w": 7,
+        "y": 0,
+        "end": 3
+      },
+      {
+        "type": "cave",
+        "x": 2,
+        "a": 45,
+        "b": 70,
+        "w": 16,
+        "y": 3,
+        "end": 3
+      },
+      {
+        "type": "beam",
+        "x": 2,
+        "a": 70,
+        "b": 81,
+        "w": 1.75,
+        "y": 3,
+        "end": 3
+      },
+      {
+        "type": "cave",
+        "x": 1,
+        "a": 81,
+        "b": 99,
+        "w": 11,
+        "y": 3,
+        "end": 3
+      }
+    ],
+    "objects": [
+      {
+        "id": "baba",
+        "x": 0,
+        "s": 10,
+        "y": 0,
+        "kind": "npc",
+        "name": "Baba Anand",
+        "role": "Shaman",
+        "lines": [
+          "Two lamps hold the shrine door. Light the west one before the east.",
+          "Leave the rope tied. I’ll follow you."
+        ],
+        "act": "follow"
+      },
+      {
+        "id": "west",
+        "x": -4,
+        "s": 19,
+        "y": 0,
+        "kind": "switch",
+        "name": "West lamp"
+      },
+      {
+        "id": "east",
+        "x": 8,
+        "s": 54,
+        "y": 3,
+        "kind": "switch",
+        "name": "East lamp"
+      },
+      {
+        "id": "gate",
+        "x": 2,
+        "s": 68,
+        "y": 3,
+        "kind": "door",
+        "name": "Shrine door"
+      },
+      {
+        "id": "brittle",
+        "x": -4,
+        "s": 57,
+        "y": 3,
+        "kind": "brittle",
+        "name": "Chip ice with axe"
+      },
+      {
+        "id": "altar",
+        "x": -4,
+        "s": 60,
+        "y": 3,
+        "kind": "loot",
+        "name": "Field case",
+        "loot": {
+          "mask": 1,
+          "bar": 3,
+          "coffee": 1
+        }
+      },
+      {
+        "id": "exit",
+        "x": 1,
+        "s": 95,
+        "y": 3,
+        "kind": "exit",
+        "name": "Continue descent"
+      }
+    ],
+    "events": [
+      {
+        "id": "light",
+        "at": 45,
+        "actions": [
+          [
+            "open",
+            "gate"
+          ],
+          [
+            "sound",
+            "bell"
+          ]
+        ],
+        "after": "east"
+      }
+    ],
+    "goals": [
+      [
+        "baba",
+        "Return to Baba Anand",
+        "Speak at the shrine"
+      ],
+      [
+        "west",
+        "Light the west lamp",
+        "By the shrine entrance"
+      ],
+      [
+        "east",
+        "Light the east lamp",
+        "At the high shrine"
+      ],
+      [
+        "exit",
+        "Find the descent route",
+        "Follow the yellow flags"
+      ]
+    ],
+    "blocks": [
+      [
+        -6,
+        3,
+        10.5,
+        0.22,
+        7,
+        29
+      ],
+      [
+        6,
+        3,
+        10.5,
+        0.22,
+        7,
+        29
+      ],
+      [
+        -1.5,
+        4.5,
+        35,
+        0.22,
+        7,
+        20
+      ],
+      [
+        5.5,
+        4.5,
+        35,
+        0.22,
+        7,
+        20
+      ],
+      [
+        -6,
+        6,
+        57.5,
+        0.22,
+        7,
+        25
+      ],
+      [
+        10,
+        6,
+        57.5,
+        0.22,
+        7,
+        25
+      ],
+      [
+        -4.5,
+        6,
+        90,
+        0.22,
+        7,
+        18
+      ],
+      [
+        6.5,
+        6,
+        90,
+        0.22,
+        7,
+        18
+      ],
+      [
+        -2.7,
+        5,
+        68,
+        6.6,
+        4,
+        0.33
+      ],
+      [
+        6.7,
+        5,
+        68,
+        6.6,
+        4,
+        0.33
+      ]
+    ],
+    "lights": [
+      [
+        -5.51,
+        1.58,
+        20,
+        16759109
+      ],
+      [
+        -2.49,
+        1.58,
+        20,
+        16759109
+      ],
+      [
+        6.49,
+        4.58,
+        55,
+        16759109
+      ],
+      [
+        9.51,
+        4.58,
+        55,
+        16759109
+      ],
+      [
+        -5.38,
+        1.58,
+        7.800000000000001,
+        16759109
+      ],
+      [
+        -5.38,
+        1.58,
+        18.599999999999998,
+        16759109
+      ],
+      [
+        5.38,
+        1.58,
+        -3,
+        16759109
+      ],
+      [
+        5.38,
+        1.58,
+        7.800000000000001,
+        16759109
+      ],
+      [
+        5.38,
+        1.58,
+        18.599999999999998,
+        16759109
+      ],
+      [
+        -0.8799999999999999,
+        3.3500000000000005,
+        36.800000000000004,
+        16759109
+      ],
+      [
+        4.88,
+        1.73,
+        26,
+        16759109
+      ],
+      [
+        4.88,
+        3.3500000000000005,
+        36.800000000000004,
+        16759109
+      ],
+      [
+        -5.38,
+        4.58,
+        56.80000000000001,
+        16759109
+      ],
+      [
+        -5.38,
+        4.58,
+        67.60000000000002,
+        16759109
+      ],
+      [
+        9.379999999999999,
+        4.58,
+        46,
+        16759109
+      ],
+      [
+        9.379999999999999,
+        4.58,
+        56.80000000000001,
+        16759109
+      ],
+      [
+        9.379999999999999,
+        4.58,
+        67.60000000000002,
+        16759109
+      ],
+      [
+        1.055,
+        4.58,
+        70,
+        16759109
+      ],
+      [
+        1.055,
+        4.58,
+        81,
+        16759109
+      ],
+      [
+        2.9450000000000003,
+        4.58,
+        70,
+        16759109
+      ],
+      [
+        2.9450000000000003,
+        4.58,
+        81,
+        16759109
+      ],
+      [
+        -3.88,
+        4.58,
+        92.80000000000001,
+        16759109
+      ],
+      [
+        5.88,
+        4.58,
+        82,
+        16759109
+      ],
+      [
+        5.88,
+        4.58,
+        92.80000000000001,
+        16759109
+      ]
+    ],
+    "signs": [
+      [
+        1,
+        5.779999999999999,
+        95,
+        2.76,
+        0.56,
+        "▼   DESCENT",
+        "#17654e",
+        0
+      ]
+    ]
+  },
+  {
+    "name": "Lower Mountain Facilities",
+    "alt": 4612,
+    "weather": "Blizzard",
+    "model": "LVL_09_LowerMountainFacilities",
+    "areas": [
+      {
+        "type": "plant",
+        "x": 0,
+        "a": -4,
+        "b": 17,
+        "w": 12,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "deep",
+        "x": 0,
+        "a": 17,
+        "b": 39,
+        "w": 8,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "snow",
+        "x": 2,
+        "a": 39,
+        "b": 56,
+        "w": 14,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "deep",
+        "x": 3,
+        "a": 56,
+        "b": 78,
+        "w": 7,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "plant",
+        "x": 3,
+        "a": 78,
+        "b": 101,
+        "w": 13,
+        "y": 0,
+        "end": 0
+      },
+      {
+        "type": "snow",
+        "x": -18,
+        "a": 39,
+        "b": 55,
+        "w": 26,
+        "y": 0,
+        "end": 0,
+        "extension": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "relay",
+        "x": -4,
+        "s": 10,
+        "y": 0,
+        "kind": "loot",
+        "name": "Relay locker",
+        "loot": {
+          "radio": 1,
+          "heat": 2,
+          "flare": 2,
+          "coffee": 2
+        }
+      },
+      {
+        "id": "hut",
+        "x": 2,
+        "s": 46,
+        "y": 0,
+        "kind": "tent",
+        "name": "Storm shelter"
+      },
+      {
+        "id": "signal",
+        "x": 3,
+        "s": 89,
+        "y": 0,
+        "kind": "switch",
+        "name": "Transmit SOS",
+        "need": [
+          "radio"
+        ]
+      },
+      {
+        "id": "exit",
+        "x": 3,
+        "s": 98,
+        "y": 0,
+        "kind": "exit",
+        "name": "Continue descent"
+      },
+      {
+        "id": "roof-24_48",
+        "x": -24,
+        "s": 48,
+        "y": 0,
+        "kind": "roof",
+        "name": "WEATHER   09"
+      },
+      {
+        "id": "outpost",
+        "x": -22.1,
+        "s": 50,
+        "y": 0,
+        "kind": "loot",
+        "name": "Station locker",
+        "loot": {
+          "parka": 1,
+          "coffee": 3,
+          "heat": 1,
+          "flare": 1
+        }
+      },
+      {
+        "id": "weatherman",
+        "x": -25,
+        "s": 48,
+        "y": 0,
+        "kind": "npc",
+        "name": "Sol",
+        "role": "Worker",
+        "lines": [
+          "Use the hand warmers before the next squall. It gets worse past the antenna."
+        ],
+        "route": null,
+        "give": {
+          "heat": 1
+        }
+      }
+    ],
+    "events": [
+      {
+        "id": "contact",
+        "at": 80,
+        "actions": [
+          [
+            "weather",
+            "Night"
+          ],
+          [
+            "say",
+            "Rescue Six here. We’ll meet you at the village. Bring a flare."
+          ]
+        ],
+        "after": "signal"
+      }
+    ],
+    "goals": [
+      [
+        "relay",
+        "Collect a radio",
+        "Search the relay locker"
+      ],
+      [
+        "signal",
+        "Transmit an SOS",
+        "Reach the far antenna"
+      ],
+      [
+        "exit",
+        "Find the descent route",
+        "Follow the yellow flags"
+      ]
+    ],
+    "blocks": [
+      [
+        -27.45,
+        1.58,
+        48,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        -26.259999999999998,
+        1.58,
+        44,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        -20.55,
+        1.58,
+        48,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        -21.740000000000002,
+        1.58,
+        44,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        -24,
+        1.6,
+        52,
+        7,
+        3.2,
+        0.26
+      ],
+      [
+        -6,
+        0.36,
+        6.5,
+        0.28,
+        0.72,
+        21
+      ],
+      [
+        -6,
+        2.7,
+        6.5,
+        0.2,
+        5,
+        21
+      ],
+      [
+        6,
+        0.36,
+        6.5,
+        0.28,
+        0.72,
+        21
+      ],
+      [
+        6,
+        2.7,
+        6.5,
+        0.2,
+        5,
+        21
+      ],
+      [
+        0,
+        2,
+        -4,
+        12,
+        4,
+        0.3
+      ],
+      [
+        -3.5,
+        0.36,
+        89.5,
+        0.28,
+        0.72,
+        23
+      ],
+      [
+        -3.5,
+        2.7,
+        89.5,
+        0.2,
+        5,
+        23
+      ],
+      [
+        9.5,
+        0.36,
+        89.5,
+        0.28,
+        0.72,
+        23
+      ],
+      [
+        9.5,
+        2.7,
+        89.5,
+        0.2,
+        5,
+        23
+      ],
+      [
+        0,
+        1,
+        46,
+        0.13,
+        2,
+        5
+      ],
+      [
+        4,
+        1,
+        46,
+        0.13,
+        2,
+        5
+      ]
+    ],
+    "lights": [
+      [
+        -24,
+        2.6,
+        48,
+        16759866
+      ],
+      [
+        -3.38,
+        1.58,
+        28.799999999999997,
+        16759109
+      ],
+      [
+        3.38,
+        1.58,
+        18,
+        16759109
+      ],
+      [
+        3.38,
+        1.58,
+        28.799999999999997,
+        16759109
+      ],
+      [
+        8.379999999999999,
+        1.58,
+        40,
+        16759109
+      ],
+      [
+        8.379999999999999,
+        1.58,
+        50.80000000000001,
+        16759109
+      ],
+      [
+        0.1200000000000001,
+        1.58,
+        67.80000000000001,
+        16759109
+      ],
+      [
+        5.88,
+        1.58,
+        57,
+        16759109
+      ],
+      [
+        5.88,
+        1.58,
+        67.80000000000001,
+        16759109
+      ],
+      [
+        2,
+        1.7,
+        46,
+        16759109
+      ]
+    ],
+    "signs": [
+      [
+        -24,
+        3.32,
+        43.45,
+        4.4,
+        0.72,
+        "WEATHER   09",
+        "#862e38",
+        0
+      ],
+      [
+        0,
+        2.79,
+        -0.5,
+        3.2,
+        0.56,
+        "NORTH   •   SERVICE",
+        "#20284c",
+        0
+      ],
+      [
+        3,
+        2.79,
+        81.5,
+        3.2,
+        0.56,
+        "NORTH   •   SERVICE",
+        "#20284c",
+        0
+      ],
+      [
+        2,
+        2.37,
+        43.45,
+        3,
+        0.53,
+        "✚   SHELTER",
+        "#bc4416",
+        0
+      ],
+      [
+        3,
+        2.78,
+        98,
+        2.76,
+        0.56,
+        "▼   DESCENT",
+        "#17654e",
+        0
+      ]
+    ]
+  },
+  {
+    "name": "Mountain Villages",
+    "alt": 3440,
+    "weather": "Night",
+    "model": "LVL_10_MountainVillages",
+    "areas": [
+      {
+        "type": "snow",
+        "x": 0,
+        "a": -4,
+        "b": 22,
+        "w": 9,
+        "y": 0,
+        "end": -4
+      },
+      {
+        "type": "snow",
+        "x": 0,
+        "a": 22,
+        "b": 60,
+        "w": 22,
+        "y": -4,
+        "end": -4
+      },
+      {
+        "type": "bridge",
+        "x": 0,
+        "a": 60,
+        "b": 76,
+        "w": 2,
+        "y": -4,
+        "end": -4
+      },
+      {
+        "type": "snow",
+        "x": 0,
+        "a": 76,
+        "b": 104,
+        "w": 18,
+        "y": -4,
+        "end": -4
+      },
+      {
+        "type": "snow",
+        "x": -22,
+        "a": 22,
+        "b": 60,
+        "w": 22,
+        "y": -4,
+        "end": -4,
+        "extension": true
+      },
+      {
+        "type": "snow",
+        "x": 22,
+        "a": 22,
+        "b": 60,
+        "w": 22,
+        "y": -4,
+        "end": -4,
+        "extension": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "pilot",
+        "x": 1,
+        "s": 37,
+        "y": -4,
+        "kind": "npc",
+        "name": "Captain Rai",
+        "role": "Rescue",
+        "lines": [
+          "We’ve got a narrow window. Fire a flare across the river.",
+          "When the beacon lights up, get to the pad."
+        ],
+        "give": {
+          "flare": 2
+        }
+      },
+      {
+        "id": "signal",
+        "x": 0,
+        "s": 85,
+        "y": -4,
+        "kind": "switch",
+        "name": "Fire a rescue flare",
+        "need": [
+          "flare"
+        ]
+      },
+      {
+        "id": "exit",
+        "x": 0,
+        "s": 100,
+        "y": -4,
+        "kind": "exit",
+        "name": "Continue descent"
+      },
+      {
+        "id": "roof-17_30",
+        "x": -17,
+        "s": 30,
+        "y": -4,
+        "kind": "roof",
+        "name": "TEA HOUSE"
+      },
+      {
+        "id": "roof-25_42",
+        "x": -25,
+        "s": 42,
+        "y": -4,
+        "kind": "roof",
+        "name": "POST OFFICE"
+      },
+      {
+        "id": "roof-17_54",
+        "x": -17,
+        "s": 54,
+        "y": -4,
+        "kind": "roof",
+        "name": "LODGE"
+      },
+      {
+        "id": "local-1",
+        "x": -9,
+        "s": 36,
+        "y": -4,
+        "kind": "npc",
+        "name": "Tara",
+        "role": "Employee",
+        "lines": [
+          "We saw the lights go out up there. Come in and warm up."
+        ],
+        "route": [
+          [
+            -9,
+            32
+          ],
+          [
+            -9,
+            53
+          ]
+        ]
+      },
+      {
+        "id": "roof17_30",
+        "x": 17,
+        "s": 30,
+        "y": -4,
+        "kind": "roof",
+        "name": "TEA HOUSE"
+      },
+      {
+        "id": "roof25_42",
+        "x": 25,
+        "s": 42,
+        "y": -4,
+        "kind": "roof",
+        "name": "POST OFFICE"
+      },
+      {
+        "id": "roof17_54",
+        "x": 17,
+        "s": 54,
+        "y": -4,
+        "kind": "roof",
+        "name": "LODGE"
+      },
+      {
+        "id": "local1",
+        "x": 9,
+        "s": 36,
+        "y": -4,
+        "kind": "npc",
+        "name": "Dawa",
+        "role": "Guide",
+        "lines": [
+          "We saw the lights go out up there. Come in and warm up."
+        ],
+        "route": [
+          [
+            9,
+            32
+          ],
+          [
+            9,
+            53
+          ]
+        ]
+      }
+    ],
+    "events": [],
+    "goals": [
+      [
+        "pilot",
+        "Contact the rescue team",
+        "Meet Captain Rai"
+      ],
+      [
+        "signal",
+        "Signal the helicopter",
+        "Fire a flare at the beacon"
+      ],
+      [
+        "exit",
+        "Reach the helipad",
+        "Board the rescue flight"
+      ]
+    ],
+    "blocks": [
+      [
+        -20.45,
+        -2.42,
+        30,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        -19.259999999999998,
+        -2.42,
+        26,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        -13.55,
+        -2.42,
+        30,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        -14.74,
+        -2.42,
+        26,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        -17,
+        -2.4,
+        34,
+        7,
+        3.2,
+        0.26
+      ],
+      [
+        -28.45,
+        -2.42,
+        42,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        -27.259999999999998,
+        -2.42,
+        38,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        -21.55,
+        -2.42,
+        42,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        -22.740000000000002,
+        -2.42,
+        38,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        -25,
+        -2.4,
+        46,
+        7,
+        3.2,
+        0.26
+      ],
+      [
+        -20.45,
+        -2.42,
+        54,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        -19.259999999999998,
+        -2.42,
+        50,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        -13.55,
+        -2.42,
+        54,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        -14.74,
+        -2.42,
+        50,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        -17,
+        -2.4,
+        58,
+        7,
+        3.2,
+        0.26
+      ],
+      [
+        13.55,
+        -2.42,
+        30,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        14.74,
+        -2.42,
+        26,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        20.45,
+        -2.42,
+        30,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        19.259999999999998,
+        -2.42,
+        26,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        17,
+        -2.4,
+        34,
+        7,
+        3.2,
+        0.26
+      ],
+      [
+        21.55,
+        -2.42,
+        42,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        22.740000000000002,
+        -2.42,
+        38,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        28.45,
+        -2.42,
+        42,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        27.259999999999998,
+        -2.42,
+        38,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        25,
+        -2.4,
+        46,
+        7,
+        3.2,
+        0.26
+      ],
+      [
+        13.55,
+        -2.42,
+        54,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        14.74,
+        -2.42,
+        50,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        20.45,
+        -2.42,
+        54,
+        0.2,
+        3.16,
+        8
+      ],
+      [
+        19.259999999999998,
+        -2.42,
+        50,
+        2.46,
+        3.16,
+        0.2
+      ],
+      [
+        17,
+        -2.4,
+        58,
+        7,
+        3.2,
+        0.26
+      ]
+    ],
+    "lights": [
+      [
+        -17,
+        -1.4,
+        30,
+        16759866
+      ],
+      [
+        -25,
+        -1.4,
+        42,
+        16759866
+      ],
+      [
+        -17,
+        -1.4,
+        54,
+        16759866
+      ],
+      [
+        17,
+        -1.4,
+        30,
+        16759866
+      ],
+      [
+        25,
+        -1.4,
+        42,
+        16759866
+      ],
+      [
+        17,
+        -1.4,
+        54,
+        16759866
+      ],
+      [
+        -3.88,
+        -0.23538461538461553,
+        7.800000000000001,
+        16759109
+      ],
+      [
+        -3.88,
+        -1.8969230769230765,
+        18.599999999999998,
+        16759109
+      ],
+      [
+        3.88,
+        1.4261538461538463,
+        -3,
+        16759109
+      ],
+      [
+        3.88,
+        -0.23538461538461553,
+        7.800000000000001,
+        16759109
+      ],
+      [
+        3.88,
+        -1.8969230769230765,
+        18.599999999999998,
+        16759109
+      ],
+      [
+        -1.08,
+        -2.42,
+        60,
+        16759109
+      ],
+      [
+        -1.08,
+        -2.42,
+        76,
+        16759109
+      ],
+      [
+        1.08,
+        -2.42,
+        60,
+        16759109
+      ],
+      [
+        1.08,
+        -2.42,
+        76,
+        16759109
+      ],
+      [
+        -8.38,
+        -2.42,
+        87.80000000000001,
+        16759109
+      ],
+      [
+        -8.38,
+        -2.42,
+        98.60000000000002,
+        16759109
+      ],
+      [
+        8.38,
+        -2.42,
+        77,
+        16759109
+      ],
+      [
+        8.38,
+        -2.42,
+        87.80000000000001,
+        16759109
+      ],
+      [
+        8.38,
+        -2.42,
+        98.60000000000002,
+        16759109
+      ]
+    ],
+    "signs": [
+      [
+        -17,
+        -0.6800000000000002,
+        25.45,
+        4.4,
+        0.72,
+        "TEA HOUSE",
+        "#862e38",
+        0
+      ],
+      [
+        -25,
+        -0.6800000000000002,
+        37.45,
+        4.4,
+        0.72,
+        "POST OFFICE",
+        "#862e38",
+        0
+      ],
+      [
+        -17,
+        -0.6800000000000002,
+        49.45,
+        4.4,
+        0.72,
+        "LODGE",
+        "#862e38",
+        0
+      ],
+      [
+        17,
+        -0.6800000000000002,
+        25.45,
+        4.4,
+        0.72,
+        "TEA HOUSE",
+        "#862e38",
+        0
+      ],
+      [
+        25,
+        -0.6800000000000002,
+        37.45,
+        4.4,
+        0.72,
+        "POST OFFICE",
+        "#862e38",
+        0
+      ],
+      [
+        17,
+        -0.6800000000000002,
+        49.45,
+        4.4,
+        0.72,
+        "LODGE",
+        "#862e38",
+        0
+      ],
+      [
+        0,
+        -1.2200000000000002,
+        100,
+        2.76,
+        0.56,
+        "RESCUE  06",
+        "#17654e",
+        0
+      ]
+    ]
+  }
+]

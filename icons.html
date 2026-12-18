@@ -1,0 +1,30 @@
+<script type="module">
+  import { load } from './src/rig'
+  import { content, model, items } from './src/content'
+  import * as T from 'three'
+  await content()
+  const r = new T.WebGLRenderer({ alpha: true, antialias: true }),
+    cam = new T.OrthographicCamera(-1, 1, 1, -1, 0.01, 10),
+    s = new T.Scene()
+  r.setSize(160, 160)
+  cam.position.set(0.78, 0.96, -3)
+  cam.lookAt(0, 0, 0)
+  let light = new T.DirectionalLight(0xffdebd, 2.5)
+  light.position.set(-3, 5, -5)
+  s.add(light, new T.HemisphereLight(0xf3fbff, 0xa68dff, 2.3))
+  window.icons = {}
+  for (const id of Object.keys(items)) {
+    const m = (await load(model(id))).scene
+    const g = new T.Group()
+    s.add(g)
+    g.add(m)
+    const b = new T.Box3().setFromObject(m)
+    m.position.sub(b.getCenter(new T.Vector3()))
+    g.scale.setScalar(1.66 / Math.max(...b.getSize(new T.Vector3()).toArray()))
+    g.rotation.z = 0.33
+    r.render(s, cam)
+    window.icons[id] = r.domElement.toDataURL().split(',')[1]
+    s.remove(g)
+  }
+  window.ready = true
+</script>
